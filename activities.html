@@ -1,314 +1,128 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN" data-lang="zh">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Activities - Sorry Qin</title>
-  <meta name="description" content="Sports, volunteer work, competitions, campus life — Sorry Qin">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>活动 - 覃佐睿</title>
+  <meta name="description" content="覃佐睿完整的运动、志愿服务、竞赛与校园活动记录。" data-zh="覃佐睿完整的运动、志愿服务、竞赛与校园活动记录。" data-en="A complete archive of Sorry Qin's sports, volunteering, competitions, and campus activities." data-i18n-attr="content">
+  <meta name="author" content="覃佐睿（Sorry Qin）">
+  <link rel="canonical" href="https://sorryqin.asia/activities.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="覃佐睿 · Sorry Qin">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="活动｜覃佐睿">
+  <meta property="og:description" content="覃佐睿完整的运动、志愿服务、竞赛与校园活动记录。">
+  <meta property="og:url" content="https://sorryqin.asia/activities.html">
+  <meta property="og:image" content="https://sorryqin.asia/images/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="覃佐睿的个人主页分享封面">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="活动｜覃佐睿">
+  <meta name="twitter:description" content="覃佐睿完整的运动、志愿服务、竞赛与校园活动记录。">
+  <meta name="twitter:image" content="https://sorryqin.asia/images/social-card.jpg">
+  <meta name="twitter:image:alt" content="覃佐睿的个人主页分享封面">
   <link rel="icon" type="image/png" href="/images/fav.png">
+  <script src="/js/theme-init.js"></script>
   <link rel="stylesheet" href="/css/styles.css">
-  <style>
-    .act-section {
-      max-width: var(--content-width);
-      margin: 0 auto var(--space-16);
-      padding: 0 clamp(var(--space-6), 5vw, var(--space-16));
-    }
-    .act-section__label {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--primary);
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      margin-bottom: var(--space-3);
-    }
-    .act-section__title {
-      font-size: 1.5rem;
-      font-weight: 700;
-      margin-bottom: var(--space-8);
-    }
-    .act-item {
-      margin-bottom: var(--space-12);
-      padding-bottom: var(--space-12);
-      border-bottom: 1px solid var(--border);
-    }
-    .act-item:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-    .act-item__date {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--primary);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: var(--space-2);
-    }
-    .act-item__title {
-      font-size: 1.2rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      margin-bottom: var(--space-2);
-    }
-    .act-item__desc {
-      color: var(--text-secondary);
-      font-size: 0.9375rem;
-      line-height: 1.6;
-      margin-bottom: var(--space-6);
-      max-width: var(--text-width);
-    }
-    .act-item__note {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: var(--space-2);
-    }
-    .act-photos {
-      display: grid;
-      gap: var(--space-4);
-    }
-    .act-photos--2 {
-      grid-template-columns: 3fr 2fr;
-    }
-    .act-photos--2r {
-      grid-template-columns: 2fr 3fr;
-    }
-    .act-photos--1 {
-      grid-template-columns: 1fr;
-    }
-    .act-photos img {
-      width: 100%;
-      border-radius: 12px;
-      background: var(--bg-surface);
-    }
-    .act-photos--tall img {
-      height: 420px;
-      object-fit: cover;
-      object-position: top center;
-    }
-    .act-photos--mid img {
-      height: 320px;
-      object-fit: cover;
-      object-position: center 30%;
-    }
-    .act-photos--wide img {
-      height: 280px;
-      object-fit: cover;
-      object-position: center 20%;
-    }
-    .act-photos--bottom img {
-      object-position: center 80%;
-    }
-    .bottom-pad { padding-bottom: var(--space-24); }
-    @media (max-width: 640px) {
-      .act-photos--2, .act-photos--2r { grid-template-columns: 1fr; }
-      .act-photos--tall img { height: 300px; }
-      .act-photos--mid img { height: 240px; }
-      .act-photos--wide img { height: 220px; }
-    }
-  </style>
 </head>
-<body>
-
-<nav class="nav">
-  <a href="/" class="nav-logo">SQ<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="/">Home</a></li>
-    <li><a href="/awards.html">Awards</a></li>
-    <li><a href="/activities.html" class="active">Activities</a></li>
-    <li><a href="/hobbies.html">Hobbies</a></li>
-    <li><a href="/blogs.html">Blogs</a></li>
-  </ul>
-  <button class="nav-theme" id="theme-toggle" aria-label="Toggle theme">
-    <svg class="nav-theme__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-    <svg class="nav-theme__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
-  </button>
-  <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-</nav>
-<div class="nav-mobile">
-  <a href="/">Home</a><a href="/awards.html">Awards</a><a href="/activities.html">Activities</a><a href="/hobbies.html">Hobbies</a><a href="/blogs.html">Blogs</a>
-</div>
-
-<header class="page-header">
-  <div class="page-header__content">
-    <span class="page-label">Beyond the Lab</span>
-    <h1 class="page-title">Activities</h1>
-    <p class="page-desc">Sports, volunteering, competitions and campus life throughout my university years.</p>
-  </div>
-</header>
-
-<!-- Sports -->
-<div class="act-section">
-  <span class="act-section__label">Sports</span>
-  <h2 class="act-section__title">Running & Basketball</h2>
-
-  <div class="act-item">
-    <span class="act-item__date">2025</span>
-    <h3 class="act-item__title">BYD China Youth Run @ HUST</h3>
-    <p class="act-item__desc">比亚迪中国青年跑华中科技大学站暨 2025 华中地区 MBA 健康跑。</p>
-    <div class="act-photos act-photos--2 act-photos--wide">
-      <img src="/images/activities/byd-run-1.jpg" alt="BYD Youth Run" loading="lazy">
-      <img src="/images/activities/byd-run-2.jpg" alt="BYD Youth Run" loading="lazy">
+<body data-title-zh="活动 - 覃佐睿" data-title-en="Activities - Sorry Qin">
+  <a class="skip-link" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/"><span class="brand-mark">SQ</span><span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span></a>
+      <ul class="nav-links">
+        <li><a href="/" data-zh="首页" data-en="Home">首页</a></li>
+        <li><a href="/projects.html" data-zh="项目" data-en="Work">项目</a></li>
+        <li><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a></li>
+        <li><a class="active" href="/activities.html" data-zh="活动" data-en="Activities">活动</a></li>
+        <li><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="language-toggle" id="language-toggle" type="button" data-zh="EN" data-en="中文">EN</button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
     </div>
-  </div>
+    <div class="mobile-nav" id="mobile-nav"><a href="/" data-zh="首页" data-en="Home">首页</a><a href="/projects.html" data-zh="项目" data-en="Work">项目</a><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></div>
+  </nav>
 
-  <div class="act-item">
-    <span class="act-item__date">2025</span>
-    <h3 class="act-item__title">HUST Neon Night Run</h3>
-    <p class="act-item__desc">华中科技大学荧光夜跑，用脚步点亮校园。</p>
-    <div class="act-photos act-photos--1">
-      <img src="/images/activities/neon-run-2025.jpg" alt="2025 Neon Night Run" loading="lazy" style="height:500px;object-fit:contain;background:var(--bg-base);">
-    </div>
-  </div>
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-zh="活动" data-en="Activities">活动</span>
+        <h1 class="page-title" data-zh="在参与中，认识更大的世界。" data-en="A wider world through participation.">在参与中，认识更大的世界。</h1>
+      </div>
+    </header>
 
-  <div class="act-item">
-    <span class="act-item__date">2024</span>
-    <h3 class="act-item__title">HUST Graduation Cup Basketball</h3>
-    <p class="act-item__desc">华中科技大学电信学院毕业杯篮球赛。</p>
-    <div class="act-photos act-photos--1 act-photos--tall">
-      <img src="/images/activities/graduation-basketball.jpg" alt="Graduation Cup Basketball" loading="lazy" style="object-position:center 60%;">
-    </div>
-  </div>
+    <nav class="activity-index" aria-label="活动分类" data-zh="活动分类" data-en="Activity categories" data-i18n-attr="aria-label">
+      <div class="container activity-index-inner">
+        <a href="#sports" data-zh="运动" data-en="Sports">运动</a>
+        <a href="#volunteering" data-zh="志愿服务" data-en="Volunteering">志愿服务</a>
+        <a href="#competitions" data-zh="竞赛与荣誉" data-en="Competitions & Honors">竞赛与荣誉</a>
+        <a href="#campus-life" data-zh="校园生活" data-en="Campus Life">校园生活</a>
+      </div>
+    </nav>
 
-  <div class="act-item">
-    <span class="act-item__date">2024</span>
-    <h3 class="act-item__title">HUST Jidian Cup 3v3 Basketball</h3>
-    <p class="act-item__desc">华中科技大学集电杯 3v3 篮球赛。</p>
-    <div class="act-photos act-photos--2r act-photos--wide">
-      <img src="/images/activities/jidian-3v3-1.jpg" alt="3v3 Basketball" loading="lazy">
-      <img src="/images/activities/jidian-3v3-2.jpg" alt="3v3 Basketball Team" loading="lazy" style="object-position:center 60%;">
-    </div>
-  </div>
+    <section class="section">
+      <div class="container">
+        <div class="activity-section" id="sports">
+          <header class="activity-section-head">
+            <span class="eyebrow" data-zh="运动" data-en="Sports">运动</span>
+            <h2 data-zh="跑步与篮球" data-en="Running & Basketball">跑步与篮球</h2>
+            <p data-zh="运动让我从压力中恢复，也让我在团队中学习专注、配合与坚持。" data-en="Sports help me reset under pressure and learn focus, teamwork, and persistence.">运动让我从压力中恢复，也让我在团队中学习专注、配合与坚持。</p>
+          </header>
 
-  <div class="act-item">
-    <span class="act-item__date">2024</span>
-    <h3 class="act-item__title">HUST Neon Night Run</h3>
-    <p class="act-item__desc">华中科技大学荧光夜跑。</p>
-  </div>
+          <article class="activity-entry">
+            <span class="activity-year">2025</span>
+            <div class="activity-content"><h3 data-zh="比亚迪中国青年跑 · 华中科技大学站" data-en="BYD China Youth Run at HUST">比亚迪中国青年跑 · 华中科技大学站</h3><p data-zh="参加比亚迪中国青年跑华中科技大学站暨 2025 华中地区 MBA 健康跑。" data-en="Joined the BYD China Youth Run at HUST and the 2025 Central China MBA Health Run.">参加比亚迪中国青年跑华中科技大学站暨 2025 华中地区 MBA 健康跑。</p><div class="activity-media"><img src="/images/activities/optimized/byd-run-1.webp" width="1600" height="1066" alt="比亚迪中国青年跑合影" data-zh="比亚迪中国青年跑合影" data-en="BYD China Youth Run group photo" data-i18n-attr="alt" loading="lazy"><img src="/images/activities/optimized/byd-run-2.webp" width="1600" height="1066" alt="比亚迪中国青年跑现场" data-zh="比亚迪中国青年跑现场" data-en="At the BYD China Youth Run" data-i18n-attr="alt" loading="lazy"></div></div>
+          </article>
+          <article class="activity-entry">
+            <span class="activity-year">2025</span>
+            <div class="activity-content"><h3 data-zh="华中科技大学荧光夜跑" data-en="HUST Neon Night Run">华中科技大学荧光夜跑</h3><p data-zh="用脚步点亮校园，在夜色里感受运动和集体活动的活力。" data-en="Lighting up the campus through an energetic night run with friends.">用脚步点亮校园，在夜色里感受运动和集体活动的活力。</p><div class="activity-media single contain"><img src="/images/activities/optimized/neon-run-2025.webp" width="1600" height="1200" alt="2025 荧光夜跑" data-zh="2025 荧光夜跑" data-en="2025 Neon Night Run" data-i18n-attr="alt" loading="lazy"></div></div>
+          </article>
+          <article class="activity-entry">
+            <span class="activity-year">2024</span>
+            <div class="activity-content"><h3 data-zh="电信学院毕业杯篮球赛" data-en="HUST EIC Graduation Cup Basketball">电信学院毕业杯篮球赛</h3><p data-zh="参加华中科技大学电信学院毕业杯篮球赛。" data-en="Played in the graduation basketball tournament at the School of Electronic Information and Communications.">参加华中科技大学电信学院毕业杯篮球赛。</p><div class="activity-media single"><img src="/images/activities/optimized/graduation-basketball.webp" width="1600" height="1200" alt="毕业杯篮球赛合影" data-zh="毕业杯篮球赛合影" data-en="Graduation Cup basketball team" data-i18n-attr="alt" loading="lazy"></div></div>
+          </article>
+          <article class="activity-entry">
+            <span class="activity-year">2024</span>
+            <div class="activity-content"><h3 data-zh="集电杯 3v3 篮球赛" data-en="HUST Jidian Cup 3v3 Basketball">集电杯 3v3 篮球赛</h3><p data-zh="参加华中科技大学集电杯 3v3 篮球赛。" data-en="Competed in the HUST Jidian Cup 3v3 basketball tournament.">参加华中科技大学集电杯 3v3 篮球赛。</p><div class="activity-media"><img src="/images/activities/optimized/jidian-3v3-1.webp" width="1600" height="1257" alt="集电杯比赛现场" data-zh="集电杯比赛现场" data-en="Jidian Cup 3v3 game" data-i18n-attr="alt" loading="lazy"><img src="/images/activities/optimized/jidian-3v3-2.webp" width="1600" height="1200" alt="集电杯队伍合影" data-zh="集电杯队伍合影" data-en="Jidian Cup team photo" data-i18n-attr="alt" loading="lazy"></div></div>
+          </article>
+          <article class="activity-entry"><span class="activity-year">2024</span><div class="activity-content"><h3 data-zh="华中科技大学荧光夜跑" data-en="HUST Neon Night Run">华中科技大学荧光夜跑</h3><p data-zh="参加校园荧光夜跑。" data-en="Joined the campus neon night run.">参加校园荧光夜跑。</p></div></article>
+          <article class="activity-entry">
+            <span class="activity-year">2021</span>
+            <div class="activity-content"><h3 data-zh="春季长跑节 5 公里" data-en="HUST Spring 5K Run">春季长跑节 5 公里</h3><p data-zh="参加华中科技大学春季长跑节暨华中地区 MBA 健康跑 5 公里。照片左一为时任校长李元元院士。" data-en="Completed the HUST Spring Long-Distance Run and Central China MBA 5K Health Run. Then-president Li Yuanyuan appears on the far left.">参加华中科技大学春季长跑节暨华中地区 MBA 健康跑 5 公里。照片左一为时任校长李元元院士。</p><div class="activity-media single"><img src="/images/activities/optimized/spring-run-2021.webp" width="1080" height="1440" alt="2021 春季长跑活动" data-zh="2021 春季长跑活动" data-en="2021 HUST Spring Run" data-i18n-attr="alt" loading="lazy"></div></div>
+          </article>
+        </div>
 
-  <div class="act-item">
-    <span class="act-item__date">2021</span>
-    <h3 class="act-item__title">HUST Spring Long-Distance Run 5Km</h3>
-    <p class="act-item__desc">华中科技大学春季长跑节暨华中地区 MBA 健康跑 5 公里。左 1 为时任校长李元元院士。</p>
-    <div class="act-photos act-photos--1">
-      <img src="/images/activities/spring-run-2021.jpg" alt="Spring Run 2021" loading="lazy" style="height:500px;object-fit:cover;object-position:center 45%;">
-    </div>
-  </div>
-</div>
+        <div class="activity-section" id="volunteering">
+          <header class="activity-section-head"><span class="eyebrow" data-zh="志愿服务" data-en="Volunteering">志愿服务</span><h2 data-zh="在需要的时候参与" data-en="Showing up when needed">在需要的时候参与</h2><p data-zh="一些事情的意义不在于规模，而在于愿意站出来、把自己的那一部分做好。" data-en="The value of some work is not its scale, but the willingness to show up and do your part well.">一些事情的意义不在于规模，而在于愿意站出来、把自己的那一部分做好。</p></header>
+          <article class="activity-entry"><span class="activity-year">2025</span><div class="activity-content"><h3 data-zh="第三届世界元宇宙大会优秀志愿者" data-en="Outstanding Volunteer, 3rd World Metaverse Conference">第三届世界元宇宙大会优秀志愿者</h3><p data-zh="参与第三届世界元宇宙大会志愿服务，并获得优秀志愿者。" data-en="Volunteered at the 3rd World Metaverse Conference and received outstanding volunteer recognition.">参与第三届世界元宇宙大会志愿服务，并获得优秀志愿者。</p></div></article>
+          <article class="activity-entry"><span class="activity-year">2022</span><div class="activity-content"><h3 data-zh="核酸检测优秀志愿者" data-en="Outstanding Nucleic Acid Testing Volunteer">核酸检测优秀志愿者</h3><p data-zh="疫情期间参与校园核酸检测志愿服务，为校园防疫贡献力量。" data-en="Supported campus nucleic acid testing during the pandemic and contributed to public-health efforts.">疫情期间参与校园核酸检测志愿服务，为校园防疫贡献力量。</p><div class="activity-media"><img src="/images/activities/optimized/covid-volunteer-1.webp" width="1200" height="1600" alt="核酸检测志愿服务" data-zh="核酸检测志愿服务" data-en="Nucleic acid testing volunteer service" data-i18n-attr="alt" loading="lazy"><img src="/images/activities/optimized/covid-volunteer-2.webp" width="1600" height="1200" alt="志愿者合影" data-zh="志愿者合影" data-en="Volunteer team photo" data-i18n-attr="alt" loading="lazy"></div></div></article>
+        </div>
 
-<!-- Volunteer -->
-<div class="act-section">
-  <span class="act-section__label">Volunteer</span>
-  <h2 class="act-section__title">Community Service</h2>
+        <div class="activity-section" id="competitions">
+          <header class="activity-section-head"><span class="eyebrow" data-zh="竞赛与荣誉" data-en="Competitions & Honors">竞赛与荣誉</span><h2 data-zh="认真参与，也享受过程" data-en="Taking part and enjoying the process">认真参与，也享受过程</h2></header>
+          <article class="activity-entry"><span class="activity-year">2025</span><div class="activity-content"><h3 data-zh="青年园垂钓大赛三等奖" data-en="Third Place, HUST Youth Garden Fishing Contest">青年园垂钓大赛三等奖</h3><p data-zh="获得华中科技大学首届青年园垂钓大赛三等奖。" data-en="Won third place in the first HUST Youth Garden Fishing Contest.">获得华中科技大学首届青年园垂钓大赛三等奖。</p><div class="activity-media single"><img src="/images/activities/optimized/fishing-contest.webp" width="1200" height="1600" alt="青年园垂钓大赛" data-zh="青年园垂钓大赛" data-en="HUST Youth Garden Fishing Contest" data-i18n-attr="alt" loading="lazy"></div></div></article>
+          <article class="activity-entry"><span class="activity-year">2021</span><div class="activity-content"><h3 data-zh="寒假社会实践答辩三等奖" data-en="Third Prize, Winter Social Practice Presentation">寒假社会实践答辩三等奖</h3><p data-zh="获得华中科技大学寒假社会实践答辩三等奖。" data-en="Received third prize in the HUST winter social practice presentation.">获得华中科技大学寒假社会实践答辩三等奖。</p></div></article>
+          <article class="activity-entry"><span class="activity-year">2021</span><div class="activity-content"><h3 data-zh="寝室文化大赛标兵寝室" data-en="Model Dormitory Award">寝室文化大赛标兵寝室</h3><p data-zh="在华中科技大学寝室文化大赛中获得标兵寝室。" data-en="Received the Model Dormitory Award in the HUST dormitory culture competition.">在华中科技大学寝室文化大赛中获得标兵寝室。</p></div></article>
+          <article class="activity-entry"><span class="activity-year">2020</span><div class="activity-content"><h3 data-zh="《信息技术导论》最佳课程报告" data-en="Best Course Report, Introduction to Information Technology">《信息技术导论》最佳课程报告</h3><p data-zh="获得电信学院《信息技术导论》课程最佳报告奖。" data-en="Received the Best Report Award in the Introduction to Information Technology course.">获得电信学院《信息技术导论》课程最佳报告奖。</p></div></article>
+        </div>
 
-  <div class="act-item">
-    <span class="act-item__date">2025</span>
-    <h3 class="act-item__title">3rd World Metaverse Conference — Outstanding Volunteer</h3>
-    <p class="act-item__desc">第三届世界元宇宙大会优秀志愿者。</p>
-  </div>
+        <div class="activity-section" id="campus-life">
+          <header class="activity-section-head"><span class="eyebrow" data-zh="校园生活" data-en="Campus Life">校园生活</span><h2 data-zh="课堂之外的经历" data-en="Experiences beyond the classroom">课堂之外的经历</h2><p data-zh="论坛、会议、宣传视频、实习和舞台表演，共同构成了比课程表更丰富的成长轨迹。" data-en="Forums, conferences, videos, internships, and stage performance shaped a journey richer than a timetable alone.">论坛、会议、宣传视频、实习和舞台表演，共同构成了比课程表更丰富的成长轨迹。</p></header>
+          <article class="activity-entry"><span class="activity-year">2025</span><div class="activity-content"><h3 data-zh="第十六届华中科技大学企业家（武汉）论坛" data-en="16th HUST Entrepreneur Forum, Wuhan">第十六届华中科技大学企业家（武汉）论坛</h3><p data-zh="参加华中科技大学第十六届企业家（武汉）论坛。" data-en="Attended the 16th HUST Entrepreneur Forum in Wuhan.">参加华中科技大学第十六届企业家（武汉）论坛。</p><div class="activity-media single"><img src="/images/activities/optimized/entrepreneur-forum.webp" width="1600" height="1200" alt="企业家论坛现场" data-zh="企业家论坛现场" data-en="At the HUST Entrepreneur Forum" data-i18n-attr="alt" loading="lazy"></div></div></article>
+          <article class="activity-entry"><span class="activity-year">2025</span><div class="activity-content"><h3 data-zh="第三届世界元宇宙大会" data-en="3rd World Metaverse Conference">第三届世界元宇宙大会</h3><p data-zh="以参会者和志愿者身份参与第三届世界元宇宙大会。" data-en="Joined the 3rd World Metaverse Conference as both an attendee and a volunteer.">以参会者和志愿者身份参与第三届世界元宇宙大会。</p><div class="activity-media"><img src="/images/activities/optimized/metaverse-conf-1.webp" width="1600" height="1066" alt="元宇宙大会现场" data-zh="元宇宙大会现场" data-en="At the World Metaverse Conference" data-i18n-attr="alt" loading="lazy"><img src="/images/activities/optimized/metaverse-conf-2.webp" width="1600" height="1067" alt="元宇宙大会合影" data-zh="元宇宙大会合影" data-en="World Metaverse Conference photo" data-i18n-attr="alt" loading="lazy"></div></div></article>
+          <article class="activity-entry"><span class="activity-year">2024</span><div class="activity-content"><h3 data-zh="华中科技大学招生宣传视频录制" data-en="HUST Admission Video Recording">华中科技大学招生宣传视频录制</h3><p data-zh="参与录制华中科技大学招生宣传视频。" data-en="Took part in recording a HUST admission video.">参与录制华中科技大学招生宣传视频。</p><div class="activity-media single"><img src="/images/activities/optimized/admission-video.webp" width="1600" height="1125" alt="招生视频录制现场" data-zh="招生视频录制现场" data-en="Recording the HUST admission video" data-i18n-attr="alt" loading="lazy"></div></div></article>
+          <article class="activity-entry"><span class="activity-year">2023</span><div class="activity-content"><h3 data-zh="中原电子实习" data-en="Internship at Zhongyuan Electronics">中原电子实习</h3><p data-zh="在中原电子公司实习，接触工程实践与产业应用。" data-en="Interned at Zhongyuan Electronics and gained exposure to engineering practice and industrial applications.">在中原电子公司实习，接触工程实践与产业应用。</p><div class="activity-media single"><img src="/images/activities/optimized/internship.webp" width="1600" height="1200" alt="中原电子实习" data-zh="中原电子实习" data-en="Internship at Zhongyuan Electronics" data-i18n-attr="alt" loading="lazy"></div></div></article>
+          <article class="activity-entry"><span class="activity-year">2018</span><div class="activity-content"><h3 data-zh="舞台剧表演" data-en="Stage Play Performance">舞台剧表演</h3><p data-zh="参与舞台剧表演，在集体创作中体验艺术表达。" data-en="Performed in a stage play and experienced artistic expression through collective creation.">参与舞台剧表演，在集体创作中体验艺术表达。</p><div class="activity-media single"><img src="/images/activities/optimized/stage-play.webp" width="1440" height="1080" alt="舞台剧演员合影" data-zh="舞台剧演员合影" data-en="Stage play cast photo" data-i18n-attr="alt" loading="lazy"></div></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  <div class="act-item">
-    <span class="act-item__date">2022</span>
-    <h3 class="act-item__title">Outstanding Nucleic Acid Testing Volunteer</h3>
-    <p class="act-item__desc">核酸检测优秀志愿者，在疫情期间为校园防疫贡献力量。</p>
-    <div class="act-photos act-photos--2">
-      <img src="/images/activities/covid-volunteer-1.jpg" alt="COVID Volunteer" loading="lazy" style="height:380px;object-fit:cover;">
-      <img src="/images/activities/covid-volunteer-2.jpg" alt="COVID Volunteer Team" loading="lazy" style="height:380px;object-fit:cover;">
-    </div>
-  </div>
-</div>
-
-<!-- Competitions & Honors -->
-<div class="act-section">
-  <span class="act-section__label">Competitions</span>
-  <h2 class="act-section__title">Honors & Contests</h2>
-
-  <div class="act-item">
-    <span class="act-item__date">2025</span>
-    <h3 class="act-item__title">HUST Youth Garden Fishing Contest — 3rd Place</h3>
-    <p class="act-item__desc">华中科技大学首届青年园垂钓大赛三等奖。</p>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2021</span>
-    <h3 class="act-item__title">Social Practice Defense — 3rd Prize</h3>
-    <p class="act-item__desc">华中科技大学寒假社会实践答辩三等奖。</p>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2021</span>
-    <h3 class="act-item__title">Model Dormitory Award</h3>
-    <p class="act-item__desc">华中科技大学寝室文化大赛标兵寝室。</p>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2020</span>
-    <h3 class="act-item__title">Best Course Report Award</h3>
-    <p class="act-item__desc">电信学院《信息技术导论》课程报告最佳报告奖。</p>
-  </div>
-</div>
-
-<!-- Campus Life -->
-<div class="act-section bottom-pad">
-  <span class="act-section__label">Campus</span>
-  <h2 class="act-section__title">Life & Events</h2>
-
-  <div class="act-item">
-    <span class="act-item__date">2025</span>
-    <h3 class="act-item__title">16th HUST Entrepreneur Forum (Wuhan)</h3>
-    <p class="act-item__desc">华中科技大学第十六届企业家（武汉）论坛。</p>
-    <div class="act-photos act-photos--1">
-      <img src="/images/activities/entrepreneur-forum.jpg" alt="Entrepreneur Forum 2025" loading="lazy" style="height:420px;object-fit:cover;">
-    </div>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2025</span>
-    <h3 class="act-item__title">3rd World Metaverse Conference</h3>
-    <p class="act-item__desc">第三届世界元宇宙大会（参会 + 志愿者）。</p>
-    <div class="act-photos act-photos--2">
-      <img src="/images/activities/metaverse-conf-1.jpg" alt="Metaverse Conference" loading="lazy" style="height:380px;object-fit:cover;">
-      <img src="/images/activities/metaverse-conf-2.jpg" alt="Metaverse Conference" loading="lazy" style="height:380px;object-fit:cover;">
-    </div>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2024</span>
-    <h3 class="act-item__title">Admission Video Recording</h3>
-    <p class="act-item__desc">参与录制华中科技大学招生宣传视频。</p>
-    <div class="act-photos act-photos--1">
-      <img src="/images/activities/admission-video.png" alt="Admission Video Recording" loading="lazy" style="height:520px;object-fit:cover;">
-    </div>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2023</span>
-    <h3 class="act-item__title">Zhongyuan Electronics Internship</h3>
-    <p class="act-item__desc">中原电子公司实习，接触工程实践与产业应用。</p>
-    <div class="act-photos act-photos--1 act-photos--tall act-photos--bottom">
-      <img src="/images/activities/internship.jpg" alt="Internship at Zhongyuan Electronics" loading="lazy">
-    </div>
-  </div>
-
-  <div class="act-item">
-    <span class="act-item__date">2018</span>
-    <h3 class="act-item__title">Stage Play Performance</h3>
-    <p class="act-item__desc">参与表演舞台剧，体验艺术的魅力。</p>
-    <div class="act-photos act-photos--1">
-      <img src="/images/activities/stage-play.jpg" alt="Stage Play Performance" loading="lazy" style="height:420px;object-fit:cover;object-position:center 20%;">
-    </div>
-  </div>
-</div>
-
-<footer class="footer">
-  <p class="footer-text">&copy; 2026 Sorry Qin &middot; All Rights Reserved</p>
-</footer>
-
-<script src="/js/script.js"></script>
-<script src="/js/theme.js"></script>
-<script src="/js/preload.js"></script>
-<script src="/js/background.js"></script>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Sorry Qin</span><span data-zh="持续参与，也持续成长。" data-en="Keep participating. Keep growing.">持续参与，也持续成长。</span></div></footer>
+  <script src="/js/script.js"></script>
 </body>
 </html>

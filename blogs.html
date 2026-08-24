@@ -1,109 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN" data-lang="zh">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blogs - Sorry Qin</title>
-  <meta name="description" content="Blog posts by Sorry Qin - Thoughts on AI, research, and technology">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+  <title>随笔 - 覃佐睿</title>
+  <meta name="description" content="覃佐睿关于技术、研究与生活的随笔。" data-zh="覃佐睿关于技术、研究与生活的随笔。" data-en="Notes by Sorry Qin on technology, research, and life." data-i18n-attr="content">
+  <meta name="author" content="覃佐睿（Sorry Qin）">
+  <link rel="canonical" href="https://sorryqin.asia/blogs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="覃佐睿 · Sorry Qin">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="随笔｜覃佐睿">
+  <meta property="og:description" content="覃佐睿关于技术、研究与生活的随笔。">
+  <meta property="og:url" content="https://sorryqin.asia/blogs.html">
+  <meta property="og:image" content="https://sorryqin.asia/images/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="覃佐睿的个人主页分享封面">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="随笔｜覃佐睿">
+  <meta name="twitter:description" content="覃佐睿关于技术、研究与生活的随笔。">
+  <meta name="twitter:image" content="https://sorryqin.asia/images/social-card.jpg">
+  <meta name="twitter:image:alt" content="覃佐睿的个人主页分享封面">
   <link rel="icon" type="image/png" href="/images/fav.png">
+  <script src="/js/theme-init.js"></script>
   <link rel="stylesheet" href="/css/styles.css">
-
-  <style>
-    .blog-list {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-4);
-    }
-    .blog-item {
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: var(--space-8);
-      text-decoration: none;
-      transition: all var(--duration-normal) var(--ease-out-expo);
-      display: block;
-    }
-    .blog-item:hover {
-      border-color: var(--primary);
-      transform: translateY(-4px);
-    }
-    .blog-item__date {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--primary);
-      margin-bottom: var(--space-2);
-    }
-    .blog-item__title {
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      margin-bottom: var(--space-2);
-    }
-    .blog-item__excerpt {
-      color: var(--text-secondary);
-      font-size: 0.9375rem;
-      line-height: 1.7;
-    }
-  </style>
 </head>
-<body>
+<body data-title-zh="随笔 - 覃佐睿" data-title-en="Notes - Sorry Qin">
+  <a class="skip-link" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/"><span class="brand-mark">SQ</span><span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span></a>
+      <ul class="nav-links">
+        <li><a href="/" data-zh="首页" data-en="Home">首页</a></li>
+        <li><a href="/projects.html" data-zh="项目" data-en="Work">项目</a></li>
+        <li><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a></li>
+        <li><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a></li>
+        <li><a class="active" href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="language-toggle" id="language-toggle" type="button" data-zh="EN" data-en="中文">EN</button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav"><a href="/" data-zh="首页" data-en="Home">首页</a><a href="/projects.html" data-zh="项目" data-en="Work">项目</a><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></div>
+  </nav>
 
-<nav class="nav">
-  <a href="/" class="nav-logo">SQ<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="/">Home</a></li>
-    <li><a href="/awards.html">Awards</a></li>
-    <li><a href="/activities.html">Activities</a></li>
-    <li><a href="/hobbies.html">Hobbies</a></li>
-    <li><a href="/blogs.html" class="active">Blogs</a></li>
-  </ul>
-  <button class="nav-theme" id="theme-toggle" aria-label="Toggle theme">
-    <svg class="nav-theme__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
-    <svg class="nav-theme__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
-  </button>
-  <button class="nav-toggle" aria-label="Toggle menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-zh="随笔" data-en="Notes">随笔</span>
+        <h1 class="page-title" data-zh="记录思考，也记录变化。" data-en="Notes on thinking and becoming.">记录思考，也记录变化。</h1>
+      </div>
+    </header>
 
-<div class="nav-mobile">
-  <a href="/">Home</a>
-  <a href="/awards.html">Awards</a>
-  <a href="/activities.html">Activities</a>
-  <a href="/hobbies.html">Hobbies</a>
-  <a href="/blogs.html">Blogs</a>
-</div>
+    <section class="section">
+      <div class="container notes-layout">
+        <article class="note-card">
+          <span class="note-meta" data-zh="生活与成长 · 2025.01.01" data-en="Life & Growth · Jan 1, 2025">生活与成长 · 2025.01.01</span>
+          <h2 data-zh="再见 2024" data-en="Goodbye, 2024">再见 2024</h2>
+          <p data-zh="2024，忙碌又充实的一年。我完成本科阶段，走进研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。" data-en="2024 was busy and fulfilling. I completed my undergraduate studies, entered graduate school, and began to rethink choices, growth, and the moments worth remembering carefully.">2024，忙碌又充实的一年。我完成本科阶段，走进研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。</p>
+        </article>
+        <aside class="note-aside">
+          <h3 data-zh="我想记录什么" data-en="What I want to keep">我想记录什么</h3>
+          <p data-zh="模型与系统背后的判断、项目做完之后的复盘，以及学习和生活中逐渐形成的看法。写下来，是为了让思考变得更清楚。" data-en="The judgment behind models and systems, reflections after projects, and perspectives formed through study and life. Writing helps make that thinking clearer.">模型与系统背后的判断、项目做完之后的复盘，以及学习和生活中逐渐形成的看法。写下来，是为了让思考变得更清楚。</p>
+        </aside>
+      </div>
+    </section>
 
-<header class="page-header">
-  <div class="page-header__content">
-    <span class="page-label">Writing</span>
-    <h1 class="page-title">Blogs</h1>
-    <p class="page-desc">Thoughts on AI research, technology, and personal experiences.</p>
-  </div>
-</header>
+    <section class="section section-tint">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow" data-zh="主题" data-en="Themes">主题</span>
+          <h2 class="section-title" data-zh="技术之外，也关心为什么" data-en="Beyond how—also asking why">技术之外，也关心为什么</h2>
+        </header>
+        <div class="focus-grid">
+          <article class="focus-card"><span class="focus-number">01</span><h3 data-zh="技术札记" data-en="Technical Notes">技术札记</h3><p data-zh="AI Agent、RAG、后端系统与计算机视觉中的实践和理解。" data-en="Practice and understanding across agents, RAG, backend systems, and computer vision.">AI Agent、RAG、后端系统与计算机视觉中的实践和理解。</p></article>
+          <article class="focus-card"><span class="focus-number">02</span><h3 data-zh="项目复盘" data-en="Project Reflections">项目复盘</h3><p data-zh="记录方案背后的取舍、踩过的坑，以及下一次会如何做得更好。" data-en="Tradeoffs behind solutions, lessons from mistakes, and how I would improve next time.">记录方案背后的取舍、踩过的坑，以及下一次会如何做得更好。</p></article>
+          <article class="focus-card"><span class="focus-number">03</span><h3 data-zh="生活与成长" data-en="Life & Growth">生活与成长</h3><p data-zh="关于阶段、选择、运动、旅行，以及如何成为更完整的自己。" data-en="On stages, choices, sports, travel, and becoming a more complete person.">关于阶段、选择、运动、旅行，以及如何成为更完整的自己。</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<main class="content">
-<div class="blog-list">
-    <a href="/blogs/goodbye-2024.html" class="blog-item">
-      <span class="blog-item__date">January 01, 2025</span>
-      <h2 class="blog-item__title">再见 2024</h2>
-      <p class="blog-item__excerpt">2024，忙碌又充实的一年</p>
-    </a>
-  </div>
-</main>
-
-<footer class="footer">
-  <p class="footer-text">&copy; 2026 Sorry Qin &middot; All Rights Reserved</p>
-</footer>
-
-<script src="/js/script.js"></script>
-<script src="/js/theme.js"></script>
-<script src="/js/preload.js"></script>
-<script src="/js/background.js"></script>
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Sorry Qin</span><span data-zh="把想法写下来。" data-en="Writing things down to think them through.">把想法写下来。</span></div></footer>
+  <script src="/js/script.js"></script>
 </body>
 </html>
