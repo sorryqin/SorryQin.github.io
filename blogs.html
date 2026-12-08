@@ -3,88 +3,224 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>随笔 - 覃佐睿</title>
-  <meta name="description" content="覃佐睿关于技术、研究与生活的随笔。" data-zh="覃佐睿关于技术、研究与生活的随笔。" data-en="Notes by Sorry Qin on technology, research, and life." data-i18n-attr="content">
+  <title>随笔 · 覃佐睿</title>
+  <meta name="description" content="覃佐睿关于 AI 工程、计算影像复盘与日常成长的笔记花园。" data-zh="覃佐睿关于 AI 工程、计算影像复盘与日常成长的笔记花园。" data-en="Notes and engineering reflections by Sorry Qin on applied AI, computational imaging, and life." data-i18n-attr="content">
   <meta name="author" content="覃佐睿（Sorry Qin）">
   <link rel="canonical" href="https://sorryqin.asia/blogs.html">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="覃佐睿 · Sorry Qin">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="随笔｜覃佐睿">
-  <meta property="og:description" content="覃佐睿关于技术、研究与生活的随笔。">
-  <meta property="og:url" content="https://sorryqin.asia/blogs.html">
-  <meta property="og:image" content="https://sorryqin.asia/images/social-card.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="覃佐睿的个人主页分享封面">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="随笔｜覃佐睿">
-  <meta name="twitter:description" content="覃佐睿关于技术、研究与生活的随笔。">
-  <meta name="twitter:image" content="https://sorryqin.asia/images/social-card.jpg">
-  <meta name="twitter:image:alt" content="覃佐睿的个人主页分享封面">
   <link rel="icon" type="image/png" href="/images/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="/js/theme-init.js"></script>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
-<body data-title-zh="随笔 - 覃佐睿" data-title-en="Notes - Sorry Qin">
+<body data-title-zh="随笔 · 覃佐睿" data-title-en="Notes · Sorry Qin">
   <a class="skip-link" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+
   <nav class="site-nav" aria-label="Primary navigation">
     <div class="nav-inner">
-      <a class="brand" href="/"><span class="brand-mark">SQ</span><span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span></a>
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="11.2" cy="11.2" r="7" stroke="currentColor" stroke-width="2.3"/>
+            <path class="q-tail" d="M16 16L20.4 20.4" stroke="var(--amber)" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span>
+      </a>
+
       <ul class="nav-links">
         <li><a href="/" data-zh="首页" data-en="Home">首页</a></li>
         <li><a href="/projects.html" data-zh="项目" data-en="Work">项目</a></li>
-        <li><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a></li>
-        <li><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a></li>
         <li><a class="active" href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></li>
+        <li><a href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a></li>
       </ul>
+
       <div class="nav-actions">
         <button class="language-toggle" id="language-toggle" type="button" data-zh="EN" data-en="中文">EN</button>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" aria-pressed="false"><span aria-hidden="true">☾</span></button>
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <defs>
+              <mask id="moonMaskNav">
+                <rect x="0" y="0" width="24" height="24" fill="white"/>
+                <circle class="moon-cutout" cx="15.5" cy="9.5" r="5" fill="black"/>
+              </mask>
+            </defs>
+            <circle cx="12" cy="12" r="5.5" fill="currentColor" stroke="none" mask="url(#moonMaskNav)"/>
+            <g class="sun-rays">
+              <line x1="12" y1="2" x2="12" y2="4.2"/>
+              <line x1="12" y1="19.8" x2="12" y2="22"/>
+              <line x1="4.93" y1="4.93" x2="6.5" y2="6.5"/>
+              <line x1="17.5" y1="17.5" x2="19.07" y2="19.07"/>
+              <line x1="2" y1="12" x2="4.2" y2="12"/>
+              <line x1="19.8" y1="12" x2="22" y2="12"/>
+              <line x1="4.93" y1="19.07" x2="6.5" y2="17.5"/>
+              <line x1="17.5" y1="6.5" x2="19.07" y2="4.93"/>
+            </g>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-controls="mobile-nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
-    <div class="mobile-nav" id="mobile-nav"><a href="/" data-zh="首页" data-en="Home">首页</a><a href="/projects.html" data-zh="项目" data-en="Work">项目</a><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/projects.html" data-zh="项目" data-en="Work">项目</a>
+      <a class="active" href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a>
+      <a href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a>
+    </div>
   </nav>
 
   <main id="main">
-    <header class="page-hero">
+    <header class="page-header">
       <div class="container">
-        <span class="eyebrow" data-zh="随笔" data-en="Notes">随笔</span>
-        <h1 class="page-title" data-zh="记录思考，也记录变化。" data-en="Notes on thinking and becoming.">记录思考，也记录变化。</h1>
+        <span class="kicker"><span class="kicker-dot"></span><span data-zh="随笔与笔记花园" data-en="NOTES GARDEN">随笔与笔记花园</span></span>
+        <h1 data-zh="写下来，才算真正想明白" data-en="Writing things down until they click">写下来，才算真正想明白</h1>
+        <p data-zh="这里不发搬运教程，只放做完项目之后的真实复盘、踩过的坑，以及某个阶段停下来回头看的几段生活记录。点击卡片即可直接展开阅读。" data-en="No recycled tutorials—just honest post-mortems, engineering lessons learned the hard way, and occasional reflections on life. Click any card to read in place.">这里不发搬运教程，只放做完项目之后的真实复盘、踩过的坑，以及某个阶段停下来回头看的几段生活记录。点击卡片即可直接展开阅读。</p>
       </div>
     </header>
 
-    <section class="section">
-      <div class="container notes-layout">
-        <article class="note-card">
-          <span class="note-meta" data-zh="生活与成长 · 2025.01.01" data-en="Life & Growth · Jan 1, 2025">生活与成长 · 2025.01.01</span>
-          <h2 data-zh="再见 2024" data-en="Goodbye, 2024">再见 2024</h2>
-          <p data-zh="2024，忙碌又充实的一年。我完成本科阶段，走进研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。" data-en="2024 was busy and fulfilling. I completed my undergraduate studies, entered graduate school, and began to rethink choices, growth, and the moments worth remembering carefully.">2024，忙碌又充实的一年。我完成本科阶段，走进研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。</p>
-        </article>
-        <aside class="note-aside">
-          <h3 data-zh="我想记录什么" data-en="What I want to keep">我想记录什么</h3>
-          <p data-zh="模型与系统背后的判断、项目做完之后的复盘，以及学习和生活中逐渐形成的看法。写下来，是为了让思考变得更清楚。" data-en="The judgment behind models and systems, reflections after projects, and perspectives formed through study and life. Writing helps make that thinking clearer.">模型与系统背后的判断、项目做完之后的复盘，以及学习和生活中逐渐形成的看法。写下来，是为了让思考变得更清楚。</p>
+    <div class="container">
+      <div class="filter-bar" data-filter-group=".article-card" role="group" aria-label="Filter notes">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true" data-zh="全部 (3)" data-en="All (3)">全部 (3)</button>
+        <button class="filter-btn" type="button" data-filter="tech" aria-pressed="false" data-zh="技术札记" data-en="Tech Notes">技术札记</button>
+        <button class="filter-btn" type="button" data-filter="reflection" aria-pressed="false" data-zh="项目复盘" data-en="Reflections">项目复盘</button>
+        <button class="filter-btn" type="button" data-filter="life" aria-pressed="false" data-zh="生活与成长" data-en="Life & Growth">生活与成长</button>
+      </div>
+
+      <div class="garden-grid">
+        <div class="article-list">
+          <!-- Article 1: RAG -->
+          <article class="article-card" data-category="tech" data-open-note="note-rag" tabindex="0" role="button">
+            <div class="note-row-top">
+              <span class="tag tag--cyan" data-zh="技术札记" data-en="Tech Note">技术札记</span>
+              <span>2026.09</span>
+              <span data-zh="· 约 4 分钟" data-en="· 4 min read">· 约 4 分钟</span>
+            </div>
+            <h2 data-zh="把 RAG 做进企业级场景后，我踩过的几个认知误区" data-en="What Actually Broke When Taking RAG to Enterprise Scale">把 RAG 做进企业级场景后，我踩过的几个认知误区</h2>
+            <p data-zh="Demo 里的 RAG 看起来只需要切块 + 向量库，但真进到多租户企业知识库里，多轮指代、专有名词漏召回、低相关噪声和无法溯源，每一样都能让用户失去信任。" data-en="Toy RAG demos look like chunking plus a vector store. In real multi-tenant enterprise workspaces, coreference, exact-term misses, noisy Top-K, and missing citations quickly erode trust.">Demo 里的 RAG 看起来只需要切块 + 向量库，但真进到多租户企业知识库里，多轮指代、专有名词漏召回、低相关噪声和无法溯源，每一样都能让用户失去信任。</p>
+            <span class="article-read-cta" data-zh="展开全文 →" data-en="Read note →">展开全文 →</span>
+          </article>
+
+          <!-- Article 2: Bokeh -->
+          <article class="article-card" data-category="reflection" data-open-note="note-bokeh" tabindex="0" role="button">
+            <div class="note-row-top">
+              <span class="tag tag--amber" data-zh="项目复盘" data-en="Reflection">项目复盘</span>
+              <span>2026.05</span>
+              <span data-zh="· 约 3 分钟" data-en="· 3 min read">· 约 3 分钟</span>
+            </div>
+            <h2 data-zh="做光学虚化时，我重新理解了“物理约束”" data-en="Rethinking Physical Constraints in Generative Optical Bokeh">做光学虚化时，我重新理解了“物理约束”</h2>
+            <p data-zh="在 vivo 做 AIGC 先验光学虚化的时候，我发现扩散模型画“像照片一样好看的背景”很容易，但要同时守住发丝边界、前后遮挡与焦外弥散圆的真实感，反而是最磨人的地方。" data-en="Working on diffusion-guided bokeh at vivo taught me that generating pretty blur is easy—respecting hair boundaries, occlusion geometry, and true optical CoC physics is the real craft.">在 vivo 做 AIGC 先验光学虚化的时候，我发现扩散模型画“像照片一样好看的背景”很容易，但要同时守住发丝边界、前后遮挡与焦外弥散圆的真实感，反而是最磨人的地方。</p>
+            <span class="article-read-cta" data-zh="展开全文 →" data-en="Read note →">展开全文 →</span>
+          </article>
+
+          <!-- Article 3: Goodbye 2024 -->
+          <article class="article-card" data-category="life" data-open-note="note-2024" tabindex="0" role="button">
+            <div class="note-row-top">
+              <span class="tag" data-zh="生活与成长" data-en="Life & Growth">生活与成长</span>
+              <span>2025.01.01</span>
+              <span data-zh="· 约 2 分钟" data-en="· 2 min read">· 约 2 分钟</span>
+            </div>
+            <h2 data-zh="再见 2024：从本科走到研究生，重新理解节奏" data-en="Goodbye 2024: Stepping Into Grad School and New Rhythms">再见 2024：从本科走到研究生，重新理解节奏</h2>
+            <p data-zh="2024，忙碌又充实的一年。完成本科阶段、走进研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。" data-en="2024 was busy and fulfilling. I completed my undergraduate studies, entered graduate school, and began to rethink choices, growth, and the moments worth remembering carefully.">2024，忙碌又充实的一年。完成本科阶段、走进研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。</p>
+            <span class="article-read-cta" data-zh="展开全文 →" data-en="Read note →">展开全文 →</span>
+          </article>
+        </div>
+
+        <!-- Compact Garden Sidebar -->
+        <aside class="side-column">
+          <div class="side-card">
+            <div class="side-card-head">
+              <h2 class="side-title">
+                <span class="side-title-dot side-title-dot--amber"></span>
+                <span data-zh="关于这块自留地" data-en="About this garden">关于这块自留地</span>
+              </h2>
+            </div>
+            <p style="font-size:0.86rem;color:var(--muted);line-height:1.68;" data-zh="不像正式博客那样追求“篇篇长文”，更像一本持续修剪的笔记：想到一个工程取舍、复盘完一个实验，或者某个阶段有了新感受，就顺手记下来，以后回头还能继续改写补充。" data-en="Less like a formal publication, more like a living notebook. Whenever an architectural tradeoff clicks or a chapter of life settles in, I write it down and keep tending it over time.">不像正式博客那样追求“篇篇长文”，更像一本持续修剪的笔记：想到一个工程取舍、复盘完一个实验，或者某个阶段有了新感受，就顺手记下来，以后回头还能继续改写补充。</p>
+          </div>
+
+          <div class="side-card">
+            <div class="side-card-head">
+              <h2 class="side-title">
+                <span class="side-title-dot"></span>
+                <span data-zh="下一步打算写" data-en="Up next">下一步打算写</span>
+              </h2>
+            </div>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;font-size:0.84rem;color:var(--muted);">
+              <li data-zh="· Agent 运行时里的工具调用边界与可观测设计" data-en="· Designing tool boundaries & tracing in agent runtimes">· Agent 运行时里的工具调用边界与可观测设计</li>
+              <li data-zh="· 从通信工程转到 CV 再到 AI 工程的几次心态变化" data-en="· Crossing from telecom to CV to AI systems engineering">· 从通信工程转到 CV 再到 AI 工程的几次心态变化</li>
+              <li data-zh="· 2026 年终复盘（等这一年走完再动笔）" data-en="· 2026 year-end review (waiting for the year to settle)">· 2026 年终复盘（等这一年走完再动笔）</li>
+            </ul>
+          </div>
         </aside>
       </div>
-    </section>
-
-    <section class="section section-tint">
-      <div class="container">
-        <header class="section-head">
-          <span class="eyebrow" data-zh="主题" data-en="Themes">主题</span>
-          <h2 class="section-title" data-zh="技术之外，也关心为什么" data-en="Beyond how—also asking why">技术之外，也关心为什么</h2>
-        </header>
-        <div class="focus-grid">
-          <article class="focus-card"><span class="focus-number">01</span><h3 data-zh="技术札记" data-en="Technical Notes">技术札记</h3><p data-zh="AI Agent、RAG、后端系统与计算机视觉中的实践和理解。" data-en="Practice and understanding across agents, RAG, backend systems, and computer vision.">AI Agent、RAG、后端系统与计算机视觉中的实践和理解。</p></article>
-          <article class="focus-card"><span class="focus-number">02</span><h3 data-zh="项目复盘" data-en="Project Reflections">项目复盘</h3><p data-zh="记录方案背后的取舍、踩过的坑，以及下一次会如何做得更好。" data-en="Tradeoffs behind solutions, lessons from mistakes, and how I would improve next time.">记录方案背后的取舍、踩过的坑，以及下一次会如何做得更好。</p></article>
-          <article class="focus-card"><span class="focus-number">03</span><h3 data-zh="生活与成长" data-en="Life & Growth">生活与成长</h3><p data-zh="关于阶段、选择、运动、旅行，以及如何成为更完整的自己。" data-en="On stages, choices, sports, travel, and becoming a more complete person.">关于阶段、选择、运动、旅行，以及如何成为更完整的自己。</p></article>
-        </div>
-      </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Sorry Qin</span><span data-zh="把想法写下来。" data-en="Writing things down to think them through.">把想法写下来。</span></div></footer>
+  <!-- Reader Modal -->
+  <div class="reader-modal" id="reader-modal" role="dialog" aria-modal="true" aria-label="Note reader">
+    <div class="reader-sheet">
+      <button class="reader-close" id="reader-close" type="button" aria-label="关闭阅读窗口">×</button>
+      <div class="reader-body" id="reader-body"></div>
+    </div>
+  </div>
+
+  <!-- Note Templates -->
+  <template id="tpl-note-rag">
+    <div class="note-row-top">
+      <span class="tag tag--cyan" data-zh="技术札记" data-en="Tech Note">技术札记</span>
+      <span>2026.09</span>
+    </div>
+    <h2 data-zh="把 RAG 做进企业级场景后，我踩过的几个认知误区" data-en="What Actually Broke When Taking RAG to Enterprise Scale">把 RAG 做进企业级场景后，我踩过的几个认知误区</h2>
+    <p data-zh="自己做玩具项目的时候，搭一个 RAG 好像只需要半天：文档切块、丢进向量库、Top-K 拼进 Prompt，跑几个问题看上去还挺像回事。但真把它放到腾讯内部多租户企业知识库里，面对真实业务同学的日常提问时，很多隐蔽的问题一下子全冒出来了。" data-en="Building a toy RAG pipeline takes half a day: chunk docs, embed them, stuff Top-K into a prompt. Once we shipped into multi-tenant enterprise workspaces with real daily queries, the real failure modes surfaced immediately.">自己做玩具项目的时候，搭一个 RAG 好像只需要半天：文档切块、丢进向量库、Top-K 拼进 Prompt，跑几个问题看上去还挺像回事。但真把它放到腾讯内部多租户企业知识库里，面对真实业务同学的日常提问时，很多隐蔽的问题一下子全冒出来了。</p>
+    <h3 data-zh="1. 用户从来不会每轮都说完整问题" data-en="1. Users never restate full context">1. 用户从来不会每轮都说完整问题</h3>
+    <p data-zh="多轮对话里最常见的是“那它怎么开通？”“上一个报错怎么排查？”。如果直接拿这句话去查向量库，召回结果几乎是随机的。把会话窗口里的实体和意图做一次轻量 Query 改写，收益远远大过盲目把底座模型从 7B 换成更大的模型。" data-en="Follow-ups like 'how do I enable it?' fail miserably if embedded raw. A lightweight multi-turn query rewrite before retrieval paid off far more than simply swapping in a bigger LLM.">多轮对话里最常见的是“那它怎么开通？”“上一个报错怎么排查？”。如果直接拿这句话去查向量库，召回结果几乎是随机的。把会话窗口里的实体和意图做一次轻量 Query 改写，收益远远大过盲目把底座模型从 7B 换成更大的模型。</p>
+    <h3 data-zh="2. 向量检索救不了专有名词，RRF 是最稳的折中" data-en="2. Vectors miss exact terms; RRF is the pragmatic bridge">2. 向量检索救不了专有名词，RRF 是最稳的折中</h3>
+    <p data-zh="企业文档里到处是内部代号、配置 Key 和错误码，语义向量对这类精确字符并不敏感。引入 BM25 全文召回后，新的麻烦是怎么合并两路结果——因为余弦距离和 BM25 分数完全不在一个尺度上。最后用 RRF（倒数排名融合）按名次合并，反而是跨不同业务知识库最省心、泛化最好的方案。" data-en="Internal service codes and error IDs don't map cleanly into semantic space. Pairing dense retrieval with BM25 solved recall, and Reciprocal Rank Fusion cleanly bypassed brittle score calibration across diverse corpora.">企业文档里到处是内部代号、配置 Key 和错误码，语义向量对这类精确字符并不敏感。引入 BM25 全文召回后，新的麻烦是怎么合并两路结果——因为余弦距离和 BM25 分数完全不在一个尺度上。最后用 RRF（倒数排名融合）按名次合并，反而是跨不同业务知识库最省心、泛化最好的方案。</p>
+    <blockquote data-zh="做企业级 AI 应用，很多时候不是比谁让模型“更会说”，而是比谁能先克制住模型在没有依据时“别瞎说”。" data-en="In enterprise AI, winning isn't making the model sound more eloquent—it's teaching the system to stay silent or cite its source when evidence is thin.">做企业级 AI 应用，很多时候不是比谁让模型“更会说”，而是比谁能先克制住模型在没有依据时“别瞎说”。</blockquote>
+    <h3 data-zh="3. 可溯源，比流畅更让人放心" data-en="3. Verifiable citations beat eloquence">3. 可溯源，比流畅更让人放心</h3>
+    <p data-zh="加上相关性分级截断和片段级引用溯源后，哪怕回答只有简洁三行，用户点一下角标就能看到对应的原文档段落，整个平台的信任感才真正立住。这也是我后来特别看重链路可观测的原因：每一跳都能看清，系统才算真正可控。" data-en="Once we added relevance grading and chunk-level citations, even concise three-line answers earned immediate user trust because people could click straight to the source paragraph.">加上相关性分级截断和片段级引用溯源后，哪怕回答只有简洁三行，用户点一下角标就能看到对应的原文档段落，整个平台的信任感才真正立住。这也是我后来特别看重链路可观测的原因：每一跳都能看清，系统才算真正可控。</p>
+  </template>
+
+  <template id="tpl-note-bokeh">
+    <div class="note-row-top">
+      <span class="tag tag--amber" data-zh="项目复盘" data-en="Reflection">项目复盘</span>
+      <span>2026.05</span>
+    </div>
+    <h2 data-zh="做光学虚化时，我重新理解了“物理约束”" data-en="Rethinking Physical Constraints in Generative Optical Bokeh">做光学虚化时，我重新理解了“物理约束”</h2>
+    <p data-zh="在 vivo 影像算法研究部做校企联培的这段时间，我一直在跟一个看似很小、实际极其挑剔的问题较劲：手机人像大光圈虚化。" data-en="During my joint research program at vivo's Imaging Algorithm department, I spent months tackling a deceptively narrow yet notoriously unforgiving problem: smartphone optical portrait bokeh.">在 vivo 影像算法研究部做校企联培的这段时间，我一直在跟一个看似很小、实际极其挑剔的问题较劲：手机人像大光圈虚化。</p>
+    <h3 data-zh="为什么传统深度虚化总差一口气？" data-en="Why depth-map blur keeps falling short">为什么传统深度虚化总差一口气？</h3>
+    <p data-zh="单看指标时你可能觉得深度估计已经很准了，但放大到人像的发丝、眼镜框、肩颈与高光背景交界处，深度图只要错几个像素，传统渲染就会把前景颜色“糊”进背景里，形成一圈很假的光晕（halo），或者把原本被前景遮挡的背景细节强行抹平。" data-en="Depth maps can look great on aggregate metrics, yet zooming into hair strands, glasses, or specular highlights reveals ugly halo bleeding wherever depth discontinuities are off by even a couple of pixels.">单看指标时你可能觉得深度估计已经很准了，但放大到人像的发丝、眼镜框、肩颈与高光背景交界处，深度图只要错几个像素，传统渲染就会把前景颜色“糊”进背景里，形成一圈很假的光晕（halo），或者把原本被前景遮挡的背景细节强行抹平。</p>
+    <h3 data-zh="扩散先验很强，但不能让它“自由发挥”" data-en="Diffusion priors are powerful—only when grounded in optics">扩散先验很强，但不能让它“自由发挥”</h3>
+    <p data-zh="引入 AIGC 扩散模型的视觉先验后，模型对遮挡补全和自然散景的想象力让人惊喜。但影像产品和画画不一样：用户拍的是真实世界里的人和光，你不能因为生成先验太活泼，就把人脸纹理微调了，或者把不该虚化的近景给化掉。" data-en="Diffusion priors excel at hallucinating plausible occluded backgrounds and creamy bokeh. Yet photography isn't illustration—you cannot let generative creativity subtly alter a person's face or violate lens depth-of-field geometry.">引入 AIGC 扩散模型的视觉先验后，模型对遮挡补全和自然散景的想象力让人惊喜。但影像产品和画画不一样：用户拍的是真实世界里的人和光，你不能因为生成先验太活泼，就把人脸纹理微调了，或者把不该虚化的近景给化掉。</p>
+    <blockquote data-zh="好的计算影像算法，是在“生成模型的想象力”和“光学物理的严谨性”之间找到那条恰到好处的平衡线。" data-en="Great computational imaging lives right on the seam between generative imagination and optical physics.">好的计算影像算法，是在“生成模型的想象力”和“光学物理的严谨性”之间找到那条恰到好处的平衡线。</blockquote>
+    <p data-zh="把数据构造、物理成像约束、训练收敛和主客观评测整个跑通之后，我对“算法落地”这件事有了特别直观的体感——论文里的优雅公式，最终都要经得起人眼放大到 200% 去挑刺。" data-en="Closing the full loop across synthetic data, physical constraints, training, and perceptual evaluation taught me that an elegant formula only counts once it survives a human zooming in to 200%.">把数据构造、物理成像约束、训练收敛和主客观评测整个跑通之后，我对“算法落地”这件事有了特别直观的体感——论文里的优雅公式，最终都要经得起人眼放大到 200% 去挑刺。</p>
+  </template>
+
+  <template id="tpl-note-2024">
+    <div class="note-row-top">
+      <span class="tag" data-zh="生活与成长" data-en="Life & Growth">生活与成长</span>
+      <span>2025.01.01</span>
+    </div>
+    <h2 data-zh="再见 2024：从本科走到研究生，重新理解节奏" data-en="Goodbye 2024: Stepping Into Grad School and New Rhythms">再见 2024：从本科走到研究生，重新理解节奏</h2>
+    <p data-zh="2024，忙碌又充实的一年。这一年我完成了本科阶段，告别了从 2020 年走到 2024 年的通信工程四年，走进了研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。" data-en="2024 was busy and fulfilling. I closed out four years of undergraduate study in communication engineering, stepped into graduate school, and started rethinking choices, growth, and the moments worth holding onto.">2024，忙碌又充实的一年。这一年我完成了本科阶段，告别了从 2020 年走到 2024 年的通信工程四年，走进了研究生生活，也开始重新理解选择、成长和那些值得认真记住的瞬间。</p>
+    <p data-zh="回看这一年，印象最深的反而并不全是成绩单上的数字，而是那些并肩完成的事：电信学院毕业杯和集电杯 3v3 的球场、华科荧光夜跑的风、录制招生视频时的热闹，还有和朋友们在不同城市重逢的傍晚。" data-en="Looking back, what stays with me most aren't just grades or milestones, but shared moments: graduation basketball tournaments, the breeze of the campus neon run, filming the admissions video, and catching up with friends.">回看这一年，印象最深的反而并不全是成绩单上的数字，而是那些并肩完成的事：电信学院毕业杯和集电杯 3v3 的球场、华科荧光夜跑的风、录制招生视频时的热闹，还有和朋友们在不同城市重逢的傍晚。</p>
+    <blockquote data-zh="技术方向可以不断延展，但人不能丢掉对生活本身的兴致。" data-en="Technical focus keeps evolving, but you never want to lose your appetite for life itself.">技术方向可以不断延展，但人不能丢掉对生活本身的兴致。</blockquote>
+    <p data-zh="接下来的阶段，希望自己能更沉得住气：写更扎实的代码，做更有意思的研究，也依然留出时间去跑步、打球、看更大的世界。" data-en="For the chapters ahead, I want to stay grounded—write steadier code, do deeper work, and always keep room to run, play ball, and explore a wider world.">接下来的阶段，希望自己能更沉得住气：写更扎实的代码，做更有意思的研究，也依然留出时间去跑步、打球、看更大的世界。</p>
+  </template>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sorry Qin</span>
+      <div class="footer-links">
+        <a href="/" data-zh="首页" data-en="Home">首页</a>
+        <a href="/projects.html" data-zh="项目" data-en="Work">项目</a>
+        <a href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a>
+        <a href="https://github.com/SorryQin" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
   <script src="/js/script.js"></script>
 </body>
 </html>

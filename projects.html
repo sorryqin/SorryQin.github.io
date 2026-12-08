@@ -3,150 +3,541 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>项目 - 覃佐睿</title>
-  <meta name="description" content="覃佐睿的 AI 应用、计算机视觉与后端工程项目。" data-zh="覃佐睿的 AI 应用、计算机视觉与后端工程项目。" data-en="AI applications, computer vision research, and backend engineering projects by Sorry Qin." data-i18n-attr="content">
+  <title>项目 · 覃佐睿</title>
+  <meta name="description" content="覃佐睿在 AI 智能体平台、企业级 RAG、计算影像与后端系统中的工程拆解与交互示意图。" data-zh="覃佐睿在 AI 智能体平台、企业级 RAG、计算影像与后端系统中的工程拆解与交互示意图。" data-en="Engineering breakdowns and interactive architecture labs across AI agents, RAG, computational imaging, and backend systems by Sorry Qin." data-i18n-attr="content">
   <meta name="author" content="覃佐睿（Sorry Qin）">
   <link rel="canonical" href="https://sorryqin.asia/projects.html">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="覃佐睿 · Sorry Qin">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="项目｜覃佐睿">
-  <meta property="og:description" content="覃佐睿的 AI 应用、计算机视觉与后端工程项目。">
-  <meta property="og:url" content="https://sorryqin.asia/projects.html">
-  <meta property="og:image" content="https://sorryqin.asia/images/social-card.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="覃佐睿的个人主页分享封面">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="项目｜覃佐睿">
-  <meta name="twitter:description" content="覃佐睿的 AI 应用、计算机视觉与后端工程项目。">
-  <meta name="twitter:image" content="https://sorryqin.asia/images/social-card.jpg">
-  <meta name="twitter:image:alt" content="覃佐睿的个人主页分享封面">
   <link rel="icon" type="image/png" href="/images/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="/js/theme-init.js"></script>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
-<body data-title-zh="项目 - 覃佐睿" data-title-en="Work - Sorry Qin">
+<body data-title-zh="项目 · 覃佐睿" data-title-en="Work · Sorry Qin">
   <a class="skip-link" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+
   <nav class="site-nav" aria-label="Primary navigation">
     <div class="nav-inner">
-      <a class="brand" href="/"><span class="brand-mark">SQ</span><span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span></a>
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="11.2" cy="11.2" r="7" stroke="currentColor" stroke-width="2.3"/>
+            <path class="q-tail" d="M16 16L20.4 20.4" stroke="var(--amber)" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span>
+      </a>
+
       <ul class="nav-links">
         <li><a href="/" data-zh="首页" data-en="Home">首页</a></li>
         <li><a class="active" href="/projects.html" data-zh="项目" data-en="Work">项目</a></li>
-        <li><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a></li>
-        <li><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a></li>
         <li><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></li>
+        <li><a href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a></li>
       </ul>
+
       <div class="nav-actions">
         <button class="language-toggle" id="language-toggle" type="button" data-zh="EN" data-en="中文">EN</button>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" aria-pressed="false"><span aria-hidden="true">☾</span></button>
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <defs>
+              <mask id="moonMaskNav">
+                <rect x="0" y="0" width="24" height="24" fill="white"/>
+                <circle class="moon-cutout" cx="15.5" cy="9.5" r="5" fill="black"/>
+              </mask>
+            </defs>
+            <circle cx="12" cy="12" r="5.5" fill="currentColor" stroke="none" mask="url(#moonMaskNav)"/>
+            <g class="sun-rays">
+              <line x1="12" y1="2" x2="12" y2="4.2"/>
+              <line x1="12" y1="19.8" x2="12" y2="22"/>
+              <line x1="4.93" y1="4.93" x2="6.5" y2="6.5"/>
+              <line x1="17.5" y1="17.5" x2="19.07" y2="19.07"/>
+              <line x1="2" y1="12" x2="4.2" y2="12"/>
+              <line x1="19.8" y1="12" x2="22" y2="12"/>
+              <line x1="4.93" y1="19.07" x2="6.5" y2="17.5"/>
+              <line x1="17.5" y1="6.5" x2="19.07" y2="4.93"/>
+            </g>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-controls="mobile-nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
     <div class="mobile-nav" id="mobile-nav">
-      <a href="/" data-zh="首页" data-en="Home">首页</a><a href="/projects.html" data-zh="项目" data-en="Work">项目</a><a href="/awards.html" data-zh="荣誉" data-en="Honors">荣誉</a><a href="/activities.html" data-zh="活动" data-en="Activities">活动</a><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a>
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a class="active" href="/projects.html" data-zh="项目" data-en="Work">项目</a>
+      <a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a>
+      <a href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a>
     </div>
   </nav>
 
   <main id="main">
-    <header class="page-hero">
+    <header class="page-header">
       <div class="container">
-        <span class="eyebrow" data-zh="项目" data-en="Work">项目</span>
-        <h1 class="page-title" data-zh="研究问题，也构建解决方案。" data-en="Researching problems. Building solutions.">研究问题，也构建解决方案。</h1>
+        <span class="kicker kicker--cyan"><span class="kicker-dot"></span><span data-zh="项目与交互拆解" data-en="WORK & INTERACTIVE LABS">项目与交互拆解</span></span>
+        <h1 data-zh="做过的系统，以及它们背后的拆解" data-en="Systems built, and how they work under the hood">做过的系统，以及它们背后的拆解</h1>
+        <p data-zh="比起只列技术栈，我更喜欢把链路画清楚——下面几个核心项目附带了可交互的原理示意图，可以点一点节点或拖动滑块感受一下当时解决的问题。" data-en="Rather than listing buzzwords, I prefer drawing out how the pieces fit together. Click the pipeline nodes or drag the optical slider below to explore the tradeoffs behind my core projects.">比起只列技术栈，我更喜欢把链路画清楚——下面几个核心项目附带了可交互的原理示意图，可以点一点节点或拖动滑块感受一下当时解决的问题。</p>
       </div>
     </header>
 
-    <section class="section">
-      <div class="container">
-        <header class="section-head">
-          <span class="eyebrow" data-zh="AI 应用" data-en="AI Applications">AI 应用</span>
-          <h2 class="section-title" data-zh="让模型进入真实工作流" data-en="Bringing models into real workflows">让模型进入真实工作流</h2>
-        </header>
-        <div class="project-grid">
-          <article class="project-card">
-            <span class="project-meta" data-zh="腾讯 · BK AIDEV" data-en="Tencent · BK AIDEV">腾讯 · BK AIDEV</span>
-            <h3 data-zh="企业级智能体开发与运行平台" data-en="Enterprise Agent Development & Runtime Platform">企业级智能体开发与运行平台</h3>
-            <p data-zh="面向企业多租户场景，统一管理模型、知识库、工具、权限、会话和发布版本。我参与 Agent SDK 运行时构建、知识库 RAG、版本发布体系和平台可观测性。" data-en="A multi-tenant platform managing models, knowledge bases, tools, permissions, sessions, and releases. I worked across Agent SDK runtime assembly, knowledge-base RAG, versioned delivery, and observability.">面向企业多租户场景，统一管理模型、知识库、工具、权限、会话和发布版本。我参与 Agent SDK 运行时构建、知识库 RAG、版本发布体系和平台可观测性。</p>
-            <ul class="tag-list"><li>Python</li><li>Django</li><li>DRF</li><li>LangGraph</li><li>RAG</li><li>Kubernetes</li></ul>
-          </article>
-          <article class="project-card">
-            <span class="project-meta" data-zh="腾讯 · 蓝鲸" data-en="Tencent · BlueKing">腾讯 · 蓝鲸</span>
-            <h3 data-zh="主机智能巡检平台" data-en="Intelligent Host Inspection Platform">主机智能巡检平台</h3>
-            <p data-zh="面向多业务主机运维场景，连接 CMDB 资产、巡检编排、定时执行、实例级权限、结果追溯和 AI 分析，形成从资产接入到异常研判的闭环。" data-en="An operations platform connecting CMDB assets, inspection orchestration, scheduling, instance-level permissions, traceable results, and AI-assisted analysis from asset intake to anomaly review.">面向多业务主机运维场景，连接 CMDB 资产、巡检编排、定时执行、实例级权限、结果追溯和 AI 分析，形成从资产接入到异常研判的闭环。</p>
-            <ul class="tag-list"><li>Python</li><li>Django REST</li><li>Celery</li><li>Redis</li><li>Vue 3</li><li>TypeScript</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
+    <div class="container">
+      <div class="case-stack">
 
-    <section class="section section-tint">
-      <div class="container">
-        <header class="section-head">
-          <span class="eyebrow" data-zh="视觉与影像" data-en="Vision & Imaging">视觉与影像</span>
-          <h2 class="section-title" data-zh="从生成式先验到真实成像" data-en="From generative priors to real-world imaging">从生成式先验到真实成像</h2>
-        </header>
-        <div class="project-grid project-grid--single">
-          <article class="project-card">
-            <span class="project-meta" data-zh="vivo · 影像算法研究" data-en="vivo · Imaging Algorithm Research">vivo · 影像算法研究</span>
-            <h3 data-zh="基于 AIGC 先验的光学虚化算法" data-en="AIGC-Guided Optical Bokeh">基于 AIGC 先验的光学虚化算法</h3>
-            <p data-zh="针对复杂边界、景深突变和遮挡区域的虚化伪影，引入扩散模型生成先验与物理成像约束，并完成数据、训练、推理和实验评测闭环。" data-en="Addressed bokeh artifacts around complex boundaries, depth discontinuities, and occlusions using diffusion priors and physical imaging constraints, with an end-to-end data, training, inference, and evaluation workflow.">针对复杂边界、景深突变和遮挡区域的虚化伪影，引入扩散模型生成先验与物理成像约束，并完成数据、训练、推理和实验评测闭环。</p>
-            <ul class="tag-list"><li>Diffusion Models</li><li>Computer Vision</li><li>Image Processing</li><li>PyTorch</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <header class="section-head">
-          <span class="eyebrow" data-zh="后端与平台" data-en="Backend & Platforms">后端与平台</span>
-          <h2 class="section-title" data-zh="构建稳定、可扩展的服务" data-en="Building reliable, extensible services">构建稳定、可扩展的服务</h2>
-        </header>
-        <div class="project-grid project-grid--single">
-          <article class="project-card">
-            <span class="project-meta" data-zh="个人项目 · 后端工程" data-en="Personal Project · Backend Engineering">个人项目 · 后端工程</span>
-            <h3 data-zh="多渠道消息推送系统" data-en="Multi-Channel Messaging Platform">多渠道消息推送系统</h3>
-            <p data-zh="统一处理模板、异步推送、定时调度、流量控制、失败重试和状态查询，并支持邮件、飞书、短信等渠道的可插拔扩展。" data-en="A unified service for templates, asynchronous delivery, scheduling, traffic control, retries, status tracking, and pluggable email, Feishu, and SMS channels.">统一处理模板、异步推送、定时调度、流量控制、失败重试和状态查询，并支持邮件、飞书、短信等渠道的可插拔扩展。</p>
-            <ul class="tag-list"><li>Java</li><li>Spring Boot</li><li>MyBatis</li><li>MySQL</li><li>Kafka</li><li>Redis</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-tint">
-      <div class="container">
-        <header class="section-head">
-          <span class="eyebrow" data-zh="研究" data-en="Research">研究</span>
-          <h2 class="section-title" data-zh="视觉理解与图像处理" data-en="Visual understanding and image processing">视觉理解与图像处理</h2>
-        </header>
-        <article class="research-feature">
-          <div>
-            <span class="project-meta" data-zh="本科毕业论文" data-en="Bachelor's Thesis">本科毕业论文</span>
-            <h2 data-zh="基于视觉语义注意力机制的零样本图像识别算法研究" data-en="Zero-Shot Image Recognition with Visual-Semantic Attention">基于视觉语义注意力机制的零样本图像识别算法研究</h2>
+        <!-- ================================================================
+             CASE 1: Tencent BK AIDEV + Interactive RAG/Agent SVG Pipeline
+             ================================================================ -->
+        <article class="case-card" id="bkaidev">
+          <div class="case-header">
+            <div>
+              <span class="kicker"><span class="kicker-dot"></span><span data-zh="腾讯 IEG · BK AIDEV · 2026" data-en="Tencent IEG · BK AIDEV · 2026">腾讯 IEG · BK AIDEV · 2026</span></span>
+              <h2 data-zh="企业级智能体开发与运行平台" data-en="Enterprise Agent Development & Runtime Platform">企业级智能体开发与运行平台</h2>
+            </div>
+            <ul class="tag-row">
+              <li class="tag tag--cyan">Python</li>
+              <li class="tag tag--cyan">LangGraph</li>
+              <li class="tag tag--amber">Hybrid RAG</li>
+              <li class="tag">Django / DRF</li>
+              <li class="tag">Kubernetes</li>
+            </ul>
           </div>
-          <p data-zh="围绕零样本学习中的视觉—语义对齐与注意力机制展开研究，使模型能够借助语义信息识别训练阶段未见过的类别。指导教师：尤新革老师。" data-en="Research on visual-semantic alignment and attention mechanisms for zero-shot learning, enabling recognition of categories not seen during training. Advisor: Xinge You.">围绕零样本学习中的视觉—语义对齐与注意力机制展开研究，使模型能够借助语义信息识别训练阶段未见过的类别。指导教师：尤新革老师。</p>
-        </article>
-      </div>
-    </section>
 
-    <section class="section">
-      <div class="container">
-        <header class="section-head">
-          <span class="eyebrow" data-zh="能力结构" data-en="Capabilities">能力结构</span>
-          <h2 class="section-title" data-zh="不只是技术关键词" data-en="More than a list of technologies">不只是技术关键词</h2>
-        </header>
-        <div class="skill-grid">
-          <article class="skill-card"><h3 data-zh="Agent 与 RAG" data-en="Agents & RAG">Agent 与 RAG</h3><p data-zh="LangChain、LangGraph、混合检索、RRF 融合、引用溯源与运行时装配。" data-en="LangChain, LangGraph, hybrid retrieval, RRF fusion, citations, and runtime composition.">LangChain、LangGraph、混合检索、RRF 融合、引用溯源与运行时装配。</p></article>
-          <article class="skill-card"><h3 data-zh="后端开发" data-en="Backend Development">后端开发</h3><p data-zh="Java、Spring Boot、Python、Django、RESTful API、MySQL 与 Redis。" data-en="Java, Spring Boot, Python, Django, RESTful APIs, MySQL, and Redis.">Java、Spring Boot、Python、Django、RESTful API、MySQL 与 Redis。</p></article>
-          <article class="skill-card"><h3 data-zh="异步与平台" data-en="Async & Platform">异步与平台</h3><p data-zh="Kafka、Celery、任务幂等、队列隔离、权限建模和可观测性。" data-en="Kafka, Celery, idempotent jobs, queue isolation, permission models, and observability.">Kafka、Celery、任务幂等、队列隔离、权限建模和可观测性。</p></article>
-          <article class="skill-card"><h3 data-zh="计算机视觉" data-en="Computer Vision">计算机视觉</h3><p data-zh="图像处理、扩散模型、视觉语义对齐与真实场景算法评测。" data-en="Image processing, diffusion models, visual-semantic alignment, and real-world evaluation.">图像处理、扩散模型、视觉语义对齐与真实场景算法评测。</p></article>
+          <p class="case-summary" data-zh="面向企业多租户场景，把模型配置、私有知识库、外部工具、实例权限和会话上下文统一收口成可编排、可灰度发布的 Agent 平台。我主要参与 Agent SDK 运行时装配、企业知识库 RAG 检索链路优化、版本发布体系和链路可观测性建设。" data-en="A multi-tenant platform unifying models, private knowledge bases, external tools, fine-grained permissions, and session state into deployable agents. I worked on the Agent SDK runtime, hybrid RAG retrieval quality, versioned delivery, and end-to-end observability.">面向企业多租户场景，把模型配置、私有知识库、外部工具、实例权限和会话上下文统一收口成可编排、可灰度发布的 Agent 平台。我主要参与 Agent SDK 运行时装配、企业知识库 RAG 检索链路优化、版本发布体系和链路可观测性建设。</p>
+
+          <!-- Interactive SVG Pipeline Lab -->
+          <div class="lab-panel" data-lab-pipeline>
+            <div class="lab-topbar">
+              <span class="lab-title">
+                <span class="lab-badge" data-zh="交互架构图" data-en="INTERACTIVE">交互架构图</span>
+                <span data-zh="悬停或点击节点，查看 RAG & Agent 运行时链路细节" data-en="Hover or click any stage to inspect the RAG & Agent runtime pipeline">悬停或点击节点，查看 RAG & Agent 运行时链路细节</span>
+              </span>
+              <div class="lab-node-tabs">
+                <button class="lab-tab-btn is-active" type="button" data-step-tab="rewrite">01 Rewrite</button>
+                <button class="lab-tab-btn" type="button" data-step-tab="recall">02 Recall</button>
+                <button class="lab-tab-btn" type="button" data-step-tab="rrf">03 RRF</button>
+                <button class="lab-tab-btn" type="button" data-step-tab="grade">04 Grade</button>
+                <button class="lab-tab-btn" type="button" data-step-tab="cite">05 Ground</button>
+              </div>
+            </div>
+
+            <div class="lab-canvas">
+              <svg viewBox="0 0 820 190" fill="none" role="img" aria-label="Enterprise Agent and Hybrid RAG pipeline diagram">
+                <defs>
+                  <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--cyan)"/>
+                  </marker>
+                  <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--amber)"/>
+                  </marker>
+                </defs>
+
+                <!-- Subtle grid dots -->
+                <rect x="8" y="8" width="804" height="174" rx="12" fill="var(--surface)" fill-opacity="0.35" stroke="var(--line)"/>
+
+                <!-- Connecting animated paths -->
+                <path class="pipe-path" d="M164 95 H208" stroke="var(--cyan)" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+                <path class="pipe-path" d="M208 95 C224 95 224 58 240 58" stroke="var(--cyan)" stroke-width="1.6"/>
+                <path class="pipe-path" d="M208 95 C224 95 224 132 240 132" stroke="var(--cyan)" stroke-width="1.6"/>
+
+                <path class="pipe-path" d="M366 58 C384 58 384 95 404 95" stroke="var(--amber)" stroke-width="1.6" marker-end="url(#arrowAmber)"/>
+                <path class="pipe-path" d="M366 132 C384 132 384 95 404 95" stroke="var(--amber)" stroke-width="1.6"/>
+
+                <path class="pipe-path" d="M518 95 H556" stroke="var(--cyan)" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+                <path class="pipe-path" d="M674 95 H708" stroke="var(--amber)" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+
+                <!-- Node 01: Query Rewrite -->
+                <g class="pipe-node is-active" data-step="rewrite" tabindex="0">
+                  <rect x="26" y="54" width="138" height="82" rx="12" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.4"/>
+                  <rect class="node-pill" x="38" y="66" width="26" height="16" rx="5" fill="var(--cyan-soft)"/>
+                  <text x="51" y="77" text-anchor="middle" fill="#fff" font-size="9" font-weight="700" font-family="JetBrains Mono, monospace">01</text>
+                  <text x="38" y="102" fill="var(--ink)" font-size="12.5" font-weight="700">Query 改写</text>
+                  <text x="38" y="120" fill="var(--muted)" font-size="10" font-family="JetBrains Mono, monospace">Multi-turn Context</text>
+                </g>
+
+                <!-- Node 02: Dual Recall (Vector + BM25 grouped) -->
+                <g class="pipe-node" data-step="recall" tabindex="0">
+                  <rect x="240" y="26" width="126" height="62" rx="11" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.4"/>
+                  <rect class="node-pill" x="251" y="36" width="24" height="15" rx="5" fill="var(--cyan-soft)"/>
+                  <text x="263" y="47" text-anchor="middle" fill="var(--cyan)" font-size="8.5" font-weight="700" font-family="JetBrains Mono, monospace">02</text>
+                  <text x="282" y="48" fill="var(--ink)" font-size="11.5" font-weight="700">向量召回</text>
+                  <text x="251" y="72" fill="var(--muted)" font-size="9.5" font-family="JetBrains Mono, monospace">Dense Semantic</text>
+
+                  <rect x="240" y="102" width="126" height="62" rx="11" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.4"/>
+                  <rect x="251" y="112" width="24" height="15" rx="5" fill="var(--teal-soft)"/>
+                  <text x="263" y="123" text-anchor="middle" fill="var(--teal)" font-size="8.5" font-weight="700" font-family="JetBrains Mono, monospace">02</text>
+                  <text x="282" y="124" fill="var(--ink)" font-size="11.5" font-weight="700">全文召回</text>
+                  <text x="251" y="148" fill="var(--muted)" font-size="9.5" font-family="JetBrains Mono, monospace">BM25 / Exact Term</text>
+                </g>
+
+                <!-- Node 03: RRF Fusion -->
+                <g class="pipe-node" data-step="rrf" tabindex="0">
+                  <rect x="406" y="54" width="112" height="82" rx="12" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.4"/>
+                  <rect class="node-pill" x="418" y="66" width="26" height="16" rx="5" fill="var(--amber-soft)"/>
+                  <text x="431" y="77" text-anchor="middle" fill="var(--amber)" font-size="9" font-weight="700" font-family="JetBrains Mono, monospace">03</text>
+                  <text x="418" y="102" fill="var(--ink)" font-size="12.5" font-weight="700">RRF 融合</text>
+                  <text x="418" y="120" fill="var(--muted)" font-size="10" font-family="JetBrains Mono, monospace">Rank Fusion</text>
+                </g>
+
+                <!-- Node 04: Relevance Grading -->
+                <g class="pipe-node" data-step="grade" tabindex="0">
+                  <rect x="558" y="54" width="116" height="82" rx="12" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.4"/>
+                  <rect class="node-pill" x="570" y="66" width="26" height="16" rx="5" fill="var(--cyan-soft)"/>
+                  <text x="583" y="77" text-anchor="middle" fill="var(--cyan)" font-size="9" font-weight="700" font-family="JetBrains Mono, monospace">04</text>
+                  <text x="570" y="102" fill="var(--ink)" font-size="12.5" font-weight="700">相关性分级</text>
+                  <text x="570" y="120" fill="var(--muted)" font-size="10" font-family="JetBrains Mono, monospace">Rerank + Filter</text>
+                </g>
+
+                <!-- Node 05: Grounded Citation -->
+                <g class="pipe-node" data-step="cite" tabindex="0">
+                  <rect x="710" y="54" width="90" height="82" rx="12" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.4"/>
+                  <rect class="node-pill" x="720" y="66" width="26" height="16" rx="5" fill="var(--teal-soft)"/>
+                  <text x="733" y="77" text-anchor="middle" fill="var(--teal)" font-size="9" font-weight="700" font-family="JetBrains Mono, monospace">05</text>
+                  <text x="720" y="102" fill="var(--ink)" font-size="12" font-weight="700">溯源回答</text>
+                  <text x="720" y="120" fill="var(--muted)" font-size="9.5" font-family="JetBrains Mono, monospace">Citations</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="lab-inspector">
+              <div>
+                <div class="lab-inspector-step" data-inspector-step>STAGE 01 / 05</div>
+                <h4 data-inspector-title>多轮对话 Query 改写与意图补全</h4>
+                <p data-inspector-desc>真实业务提问常常带着代词指代（“那它怎么配置权限？”）。在检索前先结合历史窗口做轻量指代消解和查询展开，避免直接拿残缺句去做向量检索导致召回跑偏。</p>
+              </div>
+            </div>
+
+            <script type="application/json">
+              {
+                "rewrite": {
+                  "code": "STAGE 01 / 05 · CONTEXT RESOLUTION",
+                  "titleZh": "多轮对话 Query 改写与意图补全",
+                  "titleEn": "Multi-Turn Query Rewriting & Context Resolution",
+                  "descZh": "真实业务提问常常带着代词指代（比如“那它怎么配权限？”）。在进召回前先基于会话窗口做轻量指代消解和关键词展开，避免残缺问句直接拉低向量检索命中率。",
+                  "descEn": "Real enterprise conversations rely heavily on pronouns and implicit context. Rewriting the query against recent turns before retrieval prevents vague inputs from derailing recall."
+                },
+                "recall": {
+                  "code": "STAGE 02 / 05 · HYBRID RETRIEVAL",
+                  "titleZh": "向量语义 + BM25 全文双路并行召回",
+                  "titleEn": "Parallel Dense Vector + BM25 Full-Text Recall",
+                  "descZh": "纯向量检索对业务专有名词、错误码和配置项名称容易“似是而非”；纯关键词又理解不了口语同义表达。双路召回按租户权限隔离并行执行，兼顾语义泛化与精确命中。",
+                  "descEn": "Dense vectors miss exact error codes and internal acronyms, while keyword search misses paraphrasing. Running both under tenant-scoped permissions gives coverage across both worlds."
+                },
+                "rrf": {
+                  "code": "STAGE 03 / 05 · RECIPROCAL RANK FUSION",
+                  "titleZh": "RRF 倒数排名融合，消除跨路打分尺度差",
+                  "titleEn": "RRF Fusion Without Fragile Score Calibration",
+                  "descZh": "余弦相似度与 BM25 分数不在同一量纲，硬调权重在不同知识库上极不稳定。采用 RRF 按名次融合，在几乎零额外调参成本下把两路真正高相关的片段推到前排。",
+                  "descEn": "Cosine similarity and BM25 scores live on incomparable scales. Reciprocal Rank Fusion merges both lists robustly by rank without brittle per-corpus weight tuning."
+                },
+                "grade": {
+                  "code": "STAGE 04 / 05 · RELEVANCE GRADING",
+                  "titleZh": "相关性分级与噪声截断",
+                  "titleEn": "Relevance Grading & Noise Cutoff",
+                  "descZh": "并不是每次 Top-K 都值得塞进上下文——低相关片段反而会诱导模型幻觉。通过分级阈值动态裁剪上下文，宁可明确告知“知识库暂无依据”，也不强行编造。",
+                  "descEn": "Stuffing weak Top-K chunks into the prompt actively causes hallucinations. Explicit relevance grading trims noisy context and lets the agent abstain honestly when evidence is absent."
+                },
+                "cite": {
+                  "code": "STAGE 05 / 05 · TRACEABLE GROUNDING",
+                  "titleZh": "结构化引用溯源与运行可观测性",
+                  "titleEn": "Traceable Citations & Runtime Observability",
+                  "descZh": "生成结果携带片段 ID 与原文档锚点，方便业务方一键核对出处；同时把每轮改写、召回耗时、工具调用和版本快照写入追踪链路，出问题能直接复盘定位。",
+                  "descEn": "Every answer links back to source document chunks for one-click verification, while traces capture rewrites, retrieval latency, tool calls, and release versions for rapid debugging."
+                }
+              }
+            </script>
+          </div>
+
+          <div class="case-highlights">
+            <div class="highlight-box">
+              <strong data-zh="Runtime 插件化装配" data-en="Composable Agent Runtime">Runtime 插件化装配</strong>
+              <span data-zh="把提示词、工具集、知识库与权限策略按版本快照封装，支持灰度与一键回滚。" data-en="Versioned snapshots bundling prompts, tools, KBs, and permissions for safe rollouts.">把提示词、工具集、知识库与权限策略按版本快照封装，支持灰度与一键回滚。</span>
+            </div>
+            <div class="highlight-box">
+              <strong data-zh="多租户权限边界" data-en="Multi-Tenant Isolation">多租户权限边界</strong>
+              <span data-zh="知识切片与工具执行均在召回前完成租户与实例级鉴权，防止跨空间越权泄漏。" data-en="Enforced tenant and instance-level ACL checks prior to retrieval and tool execution.">知识切片与工具执行均在召回前完成租户与实例级鉴权，防止跨空间越权泄漏。</span>
+            </div>
+            <div class="highlight-box">
+              <strong data-zh="全链路可观测" data-en="End-to-End Tracing">全链路可观测</strong>
+              <span data-zh="沉淀改写、召回、模型耗时与工具返回的结构化日志，让线上 Bad Case 可量化复盘。" data-en="Structured traces across rewrite, recall, latency, and tool outputs for systematic evals.">沉淀改写、召回、模型耗时与工具返回的结构化日志，让线上 Bad Case 可量化复盘。</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================================
+             CASE 2: vivo Optical Bokeh + Interactive Optical Bokeh Playground
+             ================================================================ -->
+        <article class="case-card" id="optical-bokeh">
+          <div class="case-header">
+            <div>
+              <span class="kicker kicker--cyan"><span class="kicker-dot"></span><span data-zh="vivo · 影像算法研究部 · 前沿创新组 · 2025 — 2026" data-en="vivo · Imaging Algorithm Research · Frontier Innovation · 2025 — 2026">vivo · 影像算法研究部 · 前沿创新组 · 2025 — 2026</span></span>
+              <h2 data-zh="基于 AIGC 先验的光学虚化算法" data-en="AIGC-Guided Optical Bokeh Algorithm">基于 AIGC 先验的光学虚化算法</h2>
+            </div>
+            <ul class="tag-row">
+              <li class="tag tag--amber">Diffusion Priors</li>
+              <li class="tag tag--cyan">Computational Imaging</li>
+              <li class="tag">PyTorch</li>
+              <li class="tag">Depth / Occlusion</li>
+            </ul>
+          </div>
+
+          <p class="case-summary" data-zh="在手机计算摄影的人像大光圈虚化里，纯依赖深度图的传统算法经常在发丝边缘、景深突变和背景遮挡处出现“色溢光晕”或生硬锯齿。这个课题将扩散模型的生成式视觉先验与真实光学成像物理约束结合起来，并完整搭通数据合成、模型训练、推理加速与主客观评测闭环。" data-en="Traditional depth-map portrait blur struggles around hairlines, sharp depth discontinuities, and occlusions—often bleeding foreground colors into the background. This work combines generative diffusion priors with physical optical constraints across the full data, training, inference, and evaluation pipeline.">在手机计算摄影的人像大光圈虚化里，纯依赖深度图的传统算法经常在发丝边缘、景深突变和背景遮挡处出现“色溢光晕”或生硬锯齿。这个课题将扩散模型的生成式视觉先验与真实光学成像物理约束结合起来，并完整搭通数据合成、模型训练、推理加速与主客观评测闭环。</p>
+
+          <!-- Interactive Optical Bokeh Lab -->
+          <div class="lab-panel" data-bokeh-lab>
+            <div class="lab-topbar">
+              <span class="lab-title">
+                <span class="lab-badge lab-badge--amber" data-zh="光学小实验" data-en="OPTICAL LAB">光学小实验</span>
+                <span data-zh="左右拖动画面或切换光圈，对比边缘色溢与真实散景光斑" data-en="Drag across the frame or change aperture to compare boundary halos vs. physical bokeh">左右拖动画面或切换光圈，对比边缘色溢与真实散景光斑</span>
+              </span>
+              <div class="aperture-pills">
+                <button class="lab-tab-btn is-active" type="button" data-aperture="1.4" aria-pressed="true">f/1.4</button>
+                <button class="lab-tab-btn" type="button" data-aperture="2.0" aria-pressed="false">f/2.0</button>
+                <button class="lab-tab-btn" type="button" data-aperture="4.0" aria-pressed="false">f/4.0</button>
+              </div>
+            </div>
+
+            <div class="bokeh-stage" style="--split: 52%;">
+              <span class="bokeh-label bokeh-label--left" data-zh="传统深度图虚化（边缘色溢）" data-en="Depth-Map Blur (Halo Artifact)">传统深度图虚化（边缘色溢）</span>
+              <span class="bokeh-label bokeh-label--right" data-zh="AIGC 先验 + 物理光学约束" data-en="AIGC Prior + Physical Bokeh">AIGC 先验 + 物理光学约束</span>
+
+              <!-- Left Layer: Traditional Depth Blur with Boundary Halo Artifact -->
+              <div class="bokeh-layer">
+                <svg viewBox="0 0 800 290" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="nightBg1" x1="0" y1="0" x2="800" y2="290" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0f172a"/>
+                      <stop offset="55%" stop-color="#1e293b"/>
+                      <stop offset="100%" stop-color="#172033"/>
+                    </linearGradient>
+                    <filter id="filterTrad" x="-20%" y="-20%" width="140%" height="140%">
+                      <feGaussianBlur id="blur-trad" stdDeviation="7.5"/>
+                    </filter>
+                  </defs>
+                  <rect width="800" height="290" fill="url(#nightBg1)"/>
+                  <!-- Flat gaussian-blurred background -->
+                  <g filter="url(#filterTrad)">
+                    <rect x="40" y="130" width="90" height="160" fill="#1e293b"/>
+                    <rect x="640" y="95" width="110" height="195" fill="#1e293b"/>
+                    <circle cx="130" cy="86" r="14" fill="#fb923c" opacity="0.55"/>
+                    <circle cx="220" cy="146" r="10" fill="#38bdf8" opacity="0.45"/>
+                    <circle cx="595" cy="74" r="16" fill="#ff7a45" opacity="0.5"/>
+                    <circle cx="670" cy="158" r="12" fill="#38bdf8" opacity="0.5"/>
+                    <circle cx="510" cy="128" r="11" fill="#facc15" opacity="0.42"/>
+                    <circle cx="290" cy="70" r="12" fill="#f97316" opacity="0.45"/>
+                  </g>
+                  <!-- Classic depth discontinuity color-bleeding halo around foreground -->
+                  <g class="trad-halo" opacity="0.78" filter="url(#filterTrad)">
+                    <ellipse cx="400" cy="148" rx="64" ry="74" fill="none" stroke="#94a3b8" stroke-width="18"/>
+                    <path d="M312 290 C322 214 352 198 400 198 C448 198 478 214 488 290" fill="none" stroke="#cbd5e1" stroke-width="16"/>
+                  </g>
+                  <!-- Foreground silhouette (in-focus subject) -->
+                  <g>
+                    <ellipse cx="400" cy="140" rx="46" ry="56" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+                    <path d="M322 290 C330 220 356 202 400 202 C444 202 470 220 478 290 Z" fill="#1f2937" stroke="#334155" stroke-width="1.5"/>
+                    <!-- Subject subtle rim -->
+                    <path d="M362 110 C374 86 424 84 438 112" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Right Layer: AIGC Prior + Physical Optical Bokeh -->
+              <div class="bokeh-layer bokeh-layer--after">
+                <svg viewBox="0 0 800 290" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="nightBg2" x1="0" y1="0" x2="800" y2="290" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0d1322"/>
+                      <stop offset="50%" stop-color="#181c2e"/>
+                      <stop offset="100%" stop-color="#22181c"/>
+                    </linearGradient>
+                    <radialGradient id="bokehAmber" cx="40%" cy="40%" r="60%">
+                      <stop offset="0%" stop-color="#ffd5b5" stop-opacity="0.9"/>
+                      <stop offset="68%" stop-color="#ff7a45" stop-opacity="0.55"/>
+                      <stop offset="92%" stop-color="#ff7a45" stop-opacity="0.78"/>
+                      <stop offset="100%" stop-color="#ff7a45" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="bokehCyan" cx="40%" cy="40%" r="60%">
+                      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.85"/>
+                      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.45"/>
+                      <stop offset="92%" stop-color="#7dd3fc" stop-opacity="0.72"/>
+                      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+                    </radialGradient>
+                    <filter id="filterAigc" x="-20%" y="-20%" width="140%" height="140%">
+                      <feGaussianBlur id="blur-aigc" stdDeviation="9.5"/>
+                    </filter>
+                  </defs>
+                  <rect width="800" height="290" fill="url(#nightBg2)"/>
+                  <!-- Soft layered background depth -->
+                  <g filter="url(#filterAigc)">
+                    <rect x="40" y="130" width="90" height="160" fill="#1e293b"/>
+                    <rect x="640" y="95" width="110" height="195" fill="#2a1d1f"/>
+                  </g>
+                  <!-- Physically plausible optical bokeh CoC discs (react to aperture pills!) -->
+                  <g>
+                    <circle class="aigc-bokeh-disc" data-r="26" cx="130" cy="86" r="29" fill="url(#bokehAmber)" opacity="0.72"/>
+                    <circle class="aigc-bokeh-disc" data-r="18" cx="220" cy="146" r="20" fill="url(#bokehCyan)" opacity="0.72"/>
+                    <circle class="aigc-bokeh-disc" data-r="30" cx="595" cy="74" r="34" fill="url(#bokehAmber)" opacity="0.72"/>
+                    <circle class="aigc-bokeh-disc" data-r="22" cx="670" cy="158" r="25" fill="url(#bokehCyan)" opacity="0.72"/>
+                    <circle class="aigc-bokeh-disc" data-r="21" cx="510" cy="128" r="24" fill="url(#bokehAmber)" opacity="0.72"/>
+                    <circle class="aigc-bokeh-disc" data-r="20" cx="290" cy="70" r="23" fill="url(#bokehAmber)" opacity="0.72"/>
+                    <circle class="aigc-bokeh-disc" data-r="15" cx="470" cy="212" r="17" fill="url(#bokehCyan)" opacity="0.65"/>
+                    <circle class="aigc-bokeh-disc" data-r="16" cx="728" cy="88" r="18" fill="url(#bokehAmber)" opacity="0.6"/>
+                  </g>
+                  <!-- Clean occlusion foreground silhouette with crisp rim light (zero halo bleed!) -->
+                  <g>
+                    <ellipse cx="400" cy="140" rx="46" ry="56" fill="#0f1522" stroke="#ff7a45" stroke-opacity="0.55" stroke-width="1.6"/>
+                    <path d="M322 290 C330 220 356 202 400 202 C444 202 470 220 478 290 Z" fill="#172033" stroke="#ff7a45" stroke-opacity="0.45" stroke-width="1.6"/>
+                    <path d="M438 112 C450 132 448 162 434 180" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.85"/>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="bokeh-divider" aria-hidden="true">
+                <span class="bokeh-handle">⇄</span>
+              </div>
+            </div>
+
+            <div class="bokeh-controls">
+              <label class="bokeh-slider-group">
+                <span data-zh="对比滑块" data-en="Compare">对比滑块</span>
+                <input type="range" min="10" max="90" value="52" data-bokeh-range aria-label="Bokeh comparison slider">
+                <span data-bokeh-split-out>52%</span>
+              </label>
+              <span class="section-heading-sub" data-zh="注：示意图用于直观解释发丝遮挡色溢与物理散景弥散圆差异" data-en="Interactive schematic illustrating occlusion halo bleed vs. optical circle-of-confusion">注：示意图用于直观解释发丝遮挡色溢与物理散景弥散圆差异</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================================
+             CASE 3 & 4: BlueKing Inspection + Multi-Channel Messaging
+             ================================================================ -->
+        <div class="case-duo">
+          <article class="case-card" id="blueking">
+            <span class="kicker kicker--cyan"><span class="kicker-dot"></span><span data-zh="腾讯 · 蓝鲸 · SRE 平台" data-en="Tencent · BlueKing · SRE">腾讯 · 蓝鲸 · SRE 平台</span></span>
+            <h2 style="font-size:1.22rem;margin:8px 0 10px;" data-zh="主机智能巡检平台" data-en="Intelligent Host Inspection Platform">主机智能巡检平台</h2>
+            <p class="case-summary" style="margin-bottom:16px;" data-zh="面向多业务主机运维，打通 CMDB 资产接入、巡检编排、定时调度、实例级鉴权、结果追溯和 AI 异常研判，让告警不再止步于一堆原始指标。" data-en="Connects CMDB asset discovery, inspection scheduling, instance-level ACLs, audit trails, and AI-assisted anomaly triage into one operations loop.">面向多业务主机运维，打通 CMDB 资产接入、巡检编排、定时调度、实例级鉴权、结果追溯和 AI 异常研判，让告警不再止步于一堆原始指标。</p>
+
+            <!-- Compact inline SVG architecture strip -->
+            <div class="work-thumb" style="margin-bottom:16px;min-height:92px;padding:12px;">
+              <svg viewBox="0 0 420 74" fill="none">
+                <path class="pipe-path" d="M88 37 H120 M204 37 H236 M320 37 H348" stroke="var(--cyan)" stroke-width="1.5"/>
+                <rect x="8" y="16" width="80" height="42" rx="8" fill="var(--surface)" stroke="var(--line-strong)"/>
+                <text x="48" y="34" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="700">CMDB</text>
+                <text x="48" y="48" text-anchor="middle" fill="var(--muted)" font-size="8.5" font-family="JetBrains Mono, monospace">Assets</text>
+
+                <rect x="122" y="16" width="82" height="42" rx="8" fill="var(--surface)" stroke="var(--cyan)"/>
+                <text x="163" y="34" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="700">Celery</text>
+                <text x="163" y="48" text-anchor="middle" fill="var(--muted)" font-size="8.5" font-family="JetBrains Mono, monospace">Schedule</text>
+
+                <rect x="238" y="16" width="82" height="42" rx="8" fill="var(--surface)" stroke="var(--line-strong)"/>
+                <text x="279" y="34" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="700">Audit</text>
+                <text x="279" y="48" text-anchor="middle" fill="var(--muted)" font-size="8.5" font-family="JetBrains Mono, monospace">ACL / Trace</text>
+
+                <rect x="350" y="16" width="64" height="42" rx="8" fill="var(--amber-soft)" stroke="var(--amber)"/>
+                <text x="382" y="34" text-anchor="middle" fill="var(--amber)" font-size="10" font-weight="700">AI</text>
+                <text x="382" y="48" text-anchor="middle" fill="var(--amber)" font-size="8.5" font-family="JetBrains Mono, monospace">Triage</text>
+              </svg>
+            </div>
+
+            <ul class="tag-row">
+              <li class="tag">Python</li>
+              <li class="tag">Django REST</li>
+              <li class="tag">Celery</li>
+              <li class="tag">Redis</li>
+              <li class="tag">Vue 3</li>
+              <li class="tag">TypeScript</li>
+            </ul>
+          </article>
+
+          <article class="case-card" id="messaging">
+            <span class="kicker"><span class="kicker-dot"></span><span data-zh="个人后端工程项目" data-en="Personal Backend System">个人后端工程项目</span></span>
+            <h2 style="font-size:1.22rem;margin:8px 0 10px;" data-zh="多渠道消息推送系统" data-en="Multi-Channel Messaging Platform">多渠道消息推送系统</h2>
+            <p class="case-summary" style="margin-bottom:16px;" data-zh="抽象统一的消息模板与下发链路，处理异步削峰、定时调度、流量控制、失败幂等重试与状态追踪，支持邮件、飞书、短信等渠道按需插拔扩展。" data-en="Unified message templating and delivery pipeline handling async buffering, scheduling, rate limits, idempotent retries, and pluggable email, Feishu, and SMS adapters.">抽象统一的消息模板与下发链路，处理异步削峰、定时调度、流量控制、失败幂等重试与状态追踪，支持邮件、飞书、短信等渠道按需插拔扩展。</p>
+
+            <!-- Compact inline SVG architecture strip -->
+            <div class="work-thumb" style="margin-bottom:16px;min-height:92px;padding:12px;">
+              <svg viewBox="0 0 420 74" fill="none">
+                <path class="pipe-path" d="M88 37 H120 M204 37 H236 M320 37 H348" stroke="var(--amber)" stroke-width="1.5"/>
+                <rect x="8" y="16" width="80" height="42" rx="8" fill="var(--surface)" stroke="var(--line-strong)"/>
+                <text x="48" y="34" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="700">Template</text>
+                <text x="48" y="48" text-anchor="middle" fill="var(--muted)" font-size="8.5" font-family="JetBrains Mono, monospace">API Gate</text>
+
+                <rect x="122" y="16" width="82" height="42" rx="8" fill="var(--amber-soft)" stroke="var(--amber)"/>
+                <text x="163" y="34" text-anchor="middle" fill="var(--amber)" font-size="10" font-weight="700">Kafka</text>
+                <text x="163" y="48" text-anchor="middle" fill="var(--amber)" font-size="8.5" font-family="JetBrains Mono, monospace">Buffer</text>
+
+                <rect x="238" y="16" width="82" height="42" rx="8" fill="var(--surface)" stroke="var(--cyan)"/>
+                <text x="279" y="34" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="700">Worker</text>
+                <text x="279" y="48" text-anchor="middle" fill="var(--muted)" font-size="8.5" font-family="JetBrains Mono, monospace">Limit/Retry</text>
+
+                <rect x="350" y="16" width="64" height="42" rx="8" fill="var(--surface)" stroke="var(--teal)"/>
+                <text x="382" y="34" text-anchor="middle" fill="var(--teal)" font-size="9.5" font-weight="700">Channels</text>
+                <text x="382" y="48" text-anchor="middle" fill="var(--muted)" font-size="8" font-family="JetBrains Mono, monospace">Mail/IM/SMS</text>
+              </svg>
+            </div>
+
+            <ul class="tag-row">
+              <li class="tag">Java</li>
+              <li class="tag">Spring Boot</li>
+              <li class="tag">Kafka</li>
+              <li class="tag">Redis</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">MyBatis</li>
+            </ul>
+          </article>
         </div>
+
+        <!-- Research Feature -->
+        <article class="research-box">
+          <div>
+            <span class="kicker kicker--cyan"><span class="kicker-dot"></span><span data-zh="本科毕业论文 · 视觉研究" data-en="B.E. THESIS · VISUAL RESEARCH">本科毕业论文 · 视觉研究</span></span>
+            <h3 data-zh="基于视觉语义注意力机制的零样本图像识别算法研究" data-en="Zero-Shot Image Recognition with Visual-Semantic Attention">基于视觉语义注意力机制的零样本图像识别算法研究</h3>
+          </div>
+          <p data-zh="围绕零样本学习中的视觉—语义对齐与局部注意力机制展开研究，使模型能借助语义属性识别训练阶段从未见过的类别。指导教师：尤新革老师。这段研究让我养成了先看清楚问题表征与约束、再动手写代码的习惯。" data-en="Investigated visual-semantic alignment and localized attention in zero-shot learning so models can generalize to unseen classes via semantic attributes. Advised by Prof. Xinge You—this work shaped how I frame representations before coding.">围绕零样本学习中的视觉—语义对齐与局部注意力机制展开研究，使模型能借助语义属性识别训练阶段从未见过的类别。指导教师：尤新革老师。这段研究让我养成了先看清楚问题表征与约束、再动手写代码的习惯。</p>
+        </article>
+
+        <!-- Compact Capabilities Strip -->
+        <section aria-label="Technical capabilities">
+          <div class="section-bar">
+            <h2 class="section-heading">
+              <span data-zh="常用工具箱" data-en="Toolbox">常用工具箱</span>
+              <span class="section-heading-sub">STACK</span>
+            </h2>
+          </div>
+          <div class="cap-strip">
+            <div class="cap-item">
+              <h3 data-zh="Agent 与 RAG" data-en="Agents & RAG">Agent 与 RAG</h3>
+              <p data-zh="LangChain、LangGraph、Query 改写、双路召回、RRF 融合、引用溯源与运行时装配。" data-en="LangChain, LangGraph, query rewriting, hybrid retrieval, RRF fusion, and traceable citations.">LangChain、LangGraph、Query 改写、双路召回、RRF 融合、引用溯源与运行时装配。</p>
+            </div>
+            <div class="cap-item">
+              <h3 data-zh="计算影像与 CV" data-en="Imaging & CV">计算影像与 CV</h3>
+              <p data-zh="PyTorch、图像处理、扩散生成先验、视觉语义对齐与真实场景主客观评测。" data-en="PyTorch, image processing, diffusion priors, visual-semantic alignment, and imaging evals.">PyTorch、图像处理、扩散生成先验、视觉语义对齐与真实场景主客观评测。</p>
+            </div>
+            <div class="cap-item">
+              <h3 data-zh="后端开发" data-en="Backend Dev">后端开发</h3>
+              <p data-zh="Python / Django / DRF、Java / Spring Boot、RESTful API 设计、MySQL 与 Redis。" data-en="Python/Django/DRF, Java/Spring Boot, RESTful APIs, MySQL, and Redis.">Python / Django / DRF、Java / Spring Boot、RESTful API 设计、MySQL 与 Redis。</p>
+            </div>
+            <div class="cap-item">
+              <h3 data-zh="异步与平台工程" data-en="Async & Platform">异步与平台工程</h3>
+              <p data-zh="Kafka、Celery、任务幂等、流量控制、实例级权限建模、K8s 与可观测链路。" data-en="Kafka, Celery, idempotent workers, rate limiting, ACL modeling, K8s, and tracing.">Kafka、Celery、任务幂等、流量控制、实例级权限建模、K8s 与可观测链路。</p>
+            </div>
+          </div>
+        </section>
+
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Sorry Qin</span><span data-zh="研究问题，也构建解决方案。" data-en="Researching problems. Building solutions.">研究问题，也构建解决方案。</span></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sorry Qin</span>
+      <div class="footer-links">
+        <a href="/" data-zh="首页" data-en="Home">首页</a>
+        <a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a>
+        <a href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a>
+        <a href="https://github.com/SorryQin" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
   <script src="/js/script.js"></script>
 </body>
 </html>

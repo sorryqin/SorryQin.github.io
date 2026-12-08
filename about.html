@@ -1,19 +1,374 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-lang="zh">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=/#intro">
-  <link rel="canonical" href="/#intro">
-  <title>正在前往首页 - 覃佐睿</title>
+  <title>关于与生活 · 覃佐睿</title>
+  <meta name="description" content="关于覃佐睿（Sorry Qin）的成长经历、荣誉记录，以及跑步、篮球、垂钓、志愿服务与校园生活影像志。" data-zh="关于覃佐睿（Sorry Qin）的成长经历、荣誉记录，以及跑步、篮球、垂钓、志愿服务与校园生活影像志。" data-en="Background, milestones, honors, and life beyond code — sports, volunteering, and campus photography by Sorry Qin." data-i18n-attr="content">
+  <meta name="author" content="覃佐睿（Sorry Qin）">
+  <link rel="canonical" href="https://sorryqin.asia/about.html">
+  <link rel="icon" type="image/png" href="/images/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="/js/theme-init.js"></script>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
-<body>
-  <main class="legacy-message container">
-    <div>
-      <h1>关于内容已经合并到首页</h1>
-      <p><a class="text-link" href="/#intro">继续前往</a></p>
+<body data-title-zh="关于与生活 · 覃佐睿" data-title-en="About & Life · Sorry Qin">
+  <a class="skip-link" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="11.2" cy="11.2" r="7" stroke="currentColor" stroke-width="2.3"/>
+            <path class="q-tail" d="M16 16L20.4 20.4" stroke="var(--amber)" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name" data-zh="覃佐睿" data-en="Sorry Qin">覃佐睿</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="/" data-zh="首页" data-en="Home">首页</a></li>
+        <li><a href="/projects.html" data-zh="项目" data-en="Work">项目</a></li>
+        <li><a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a></li>
+        <li><a class="active" href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="language-toggle" id="language-toggle" type="button" data-zh="EN" data-en="中文">EN</button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <defs>
+              <mask id="moonMaskNav">
+                <rect x="0" y="0" width="24" height="24" fill="white"/>
+                <circle class="moon-cutout" cx="15.5" cy="9.5" r="5" fill="black"/>
+              </mask>
+            </defs>
+            <circle cx="12" cy="12" r="5.5" fill="currentColor" stroke="none" mask="url(#moonMaskNav)"/>
+            <g class="sun-rays">
+              <line x1="12" y1="2" x2="12" y2="4.2"/>
+              <line x1="12" y1="19.8" x2="12" y2="22"/>
+              <line x1="4.93" y1="4.93" x2="6.5" y2="6.5"/>
+              <line x1="17.5" y1="17.5" x2="19.07" y2="19.07"/>
+              <line x1="2" y1="12" x2="4.2" y2="12"/>
+              <line x1="19.8" y1="12" x2="22" y2="12"/>
+              <line x1="4.93" y1="19.07" x2="6.5" y2="17.5"/>
+              <line x1="17.5" y1="6.5" x2="19.07" y2="4.93"/>
+            </g>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="打开导航菜单" aria-controls="mobile-nav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="/" data-zh="首页" data-en="Home">首页</a>
+      <a href="/projects.html" data-zh="项目" data-en="Work">项目</a>
+      <a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a>
+      <a class="active" href="/about.html" data-zh="关于与生活" data-en="About & Life">关于与生活</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-header">
+      <div class="container">
+        <span class="kicker"><span class="kicker-dot"></span><span data-zh="关于与生活" data-en="ABOUT & LIFE">关于与生活</span></span>
+        <h1 data-zh="一个喜欢写系统，也热爱折腾生活的人" data-en="Someone who enjoys building systems—and living outside them">一个喜欢写系统，也热爱折腾生活的人</h1>
+        <p data-zh="这一页收拢了我的成长轨迹、学业与实践荣誉，以及代码之外的跑步、篮球、钓鱼、志愿服务与校园记忆。" data-en="My full path so far, academic and community honors, and a photo archive of sports, volunteering, fishing, and campus life.">这一页收拢了我的成长轨迹、学业与实践荣誉，以及代码之外的跑步、篮球、钓鱼、志愿服务与校园记忆。</p>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Intro + Sunny Portrait -->
+      <section class="about-top-grid" id="intro">
+        <div class="prose-card">
+          <h2 data-zh="从荆州到武汉，在算法与工程之间游走" data-en="From Jingzhou to Wuhan, working between algorithms and systems">从荆州到武汉，在算法与工程之间游走</h2>
+          <p data-zh="我叫覃佐睿（Sorry Qin），目前在华中科技大学读电子信息硕士。一路走来并不算“直线型”：高中在荆州中学，本科在华科读通信工程，慢慢对人工智能与视觉理解产生兴趣；研究生进入国家防伪工程技术研究中心做图像处理，后来又在 vivo 做影像算法研究，在腾讯做 AI Agent 与 SRE 平台开发。" data-en="I'm Sorry Qin, currently pursuing my M.E. in Electronic Information at HUST. My path hasn't been strictly linear: starting from communication engineering, moving into image processing and computational imaging at vivo, and diving into AI agent platforms and backend engineering at Tencent.">我叫覃佐睿（Sorry Qin），目前在华中科技大学读电子信息硕士。一路走来并不算“直线型”：高中在荆州中学，本科在华科读通信工程，慢慢对人工智能与视觉理解产生兴趣；研究生进入国家防伪工程技术研究中心做图像处理，后来又在 vivo 做影像算法研究，在腾讯做 AI Agent 与 SRE 平台开发。</p>
+          <p data-zh="我很享受这种跨界的状态——做研究帮我习惯把问题定义清楚，写后端和平台让我能把想法真正交付出去，而贴近真实业务让我时刻记得“它到底有没有帮到人”。" data-en="I enjoy working at that intersection: research teaches me to frame problems sharply, backend and platform engineering lets me ship reliable systems, and real users keep everything grounded.">我很享受这种跨界的状态——做研究帮我习惯把问题定义清楚，写后端和平台让我能把想法真正交付出去，而贴近真实业务让我时刻记得“它到底有没有帮到人”。</p>
+          <p data-zh="脱离屏幕的时候，我喜欢大汗淋漓的 5 公里长跑和 3v3 篮球赛，也喜欢安安静静在青年园湖边坐一下午钓鱼。我觉得有趣的灵魂和扎实的技术从来不冲突。" data-en="Off screen, I love a good 5K run or 3v3 basketball game just as much as a quiet afternoon fishing by the campus lake. Good engineering and an alive, curious life feed each other.">脱离屏幕的时候，我喜欢大汗淋漓的 5 公里长跑和 3v3 篮球赛，也喜欢安安静静在青年园湖边坐一下午钓鱼。我觉得有趣的灵魂和扎实的技术从来不冲突。</p>
+        </div>
+
+        <figure class="about-photo-card">
+          <img src="/images/qin-sunny.jpg" alt="覃佐睿在活动现场" data-zh="覃佐睿在活动现场" data-en="Sorry Qin at a game-themed event" data-i18n-attr="alt" data-lightbox-img>
+          <figcaption class="about-photo-caption">
+            <span data-zh="生活不只有代码" data-en="More than code">生活不只有代码</span>
+            <span>Wuhan · 2026</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Full Experience & Education -->
+      <section class="journey-split" aria-label="Experience and Education">
+        <div class="journey-panel">
+          <h3 data-zh="实践与实习经历" data-en="Experience">实践与实习经历</h3>
+          <div class="full-timeline">
+            <div class="ft-row">
+              <span class="ft-date">2026.07 — 2026.09</span>
+              <div>
+                <h4 data-zh="SRE 应用开发" data-en="SRE Application Development">SRE 应用开发</h4>
+                <p data-zh="腾讯 IEG · SRE 平台研发中心（BK AIDEV 智能体平台 / 蓝鲸巡检）" data-en="Tencent IEG · SRE Platform R&D Center (BK AIDEV / BlueKing)">腾讯 IEG · SRE 平台研发中心（BK AIDEV 智能体平台 / 蓝鲸巡检）</p>
+              </div>
+            </div>
+            <div class="ft-row">
+              <span class="ft-date">2025.09 — 2026.06</span>
+              <div>
+                <h4 data-zh="算法工程师（校企联培）" data-en="Algorithm Engineer (Joint Program)">算法工程师（校企联培）</h4>
+                <p data-zh="vivo · 影像算法研究部 · 前沿创新组（AIGC 先验光学虚化）" data-en="vivo · Imaging Algorithm Research · Frontier Innovation">vivo · 影像算法研究部 · 前沿创新组（AIGC 先验光学虚化）</p>
+              </div>
+            </div>
+            <div class="ft-row">
+              <span class="ft-date">2023</span>
+              <div>
+                <h4 data-zh="工程实习" data-en="Engineering Internship">工程实习</h4>
+                <p data-zh="中原电子 · 工程实践与产业应用" data-en="Zhongyuan Electronics · Industrial engineering practice">中原电子 · 工程实践与产业应用</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="journey-panel">
+          <h3 data-zh="教育背景" data-en="Education">教育背景</h3>
+          <div class="full-timeline">
+            <div class="ft-row">
+              <span class="ft-date" data-zh="2024.09 — 2027.06" data-en="2024.09 — 2027.06">2024.09 — 2027.06</span>
+              <div>
+                <h4 data-zh="电子信息硕士（预计）" data-en="M.E. in Electronic Information (Expected)">电子信息硕士（预计）</h4>
+                <p data-zh="华中科技大学 · 国家防伪工程技术研究中心 · 图像处理方向" data-en="HUST · National Anti-Counterfeit Engineering Research Center · Image Processing">华中科技大学 · 国家防伪工程技术研究中心 · 图像处理方向</p>
+              </div>
+            </div>
+            <div class="ft-row">
+              <span class="ft-date">2020.09 — 2024.06</span>
+              <div>
+                <h4 data-zh="通信工程学士" data-en="B.E. in Communication Engineering">通信工程学士</h4>
+                <p data-zh="华中科技大学 · 从通信工程拓展至机器学习与计算机视觉" data-en="HUST · Expanded from telecom into ML and computer vision">华中科技大学 · 从通信工程拓展至机器学习与计算机视觉</p>
+              </div>
+            </div>
+            <div class="ft-row">
+              <span class="ft-date">2017 — 2020</span>
+              <div>
+                <h4 data-zh="高中阶段" data-en="High School">高中阶段</h4>
+                <p data-zh="荆州中学" data-en="Jingzhou High School">荆州中学</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compact Refined Honors Section (Absorbed from awards.html) -->
+      <section class="honors-section" id="honors">
+        <div class="section-bar">
+          <h2 class="section-heading">
+            <span data-zh="荣誉与奖项记录" data-en="Honors & Recognition">荣誉与奖项记录</span>
+            <span class="section-heading-sub">ARCHIVE</span>
+          </h2>
+        </div>
+        <div class="honors-grid">
+          <div class="honor-row"><div><strong data-zh="三好学生奖学金" data-en="Three-Good Student Scholarship">三好学生奖学金</strong><small data-zh="校级三好学生" data-en="University-level recognition">校级三好学生</small></div><span class="honor-date">2025.11</span></div>
+          <div class="honor-row"><div><strong data-zh="硕士二等学业奖学金" data-en="Second-Class Graduate Scholarship">硕士二等学业奖学金</strong><small data-zh="研究生阶段学业表现" data-en="Graduate academic achievement">研究生阶段学业表现</small></div><span class="honor-date">2025.10</span></div>
+          <div class="honor-row"><div><strong data-zh="第三届世界元宇宙大会优秀志愿者" data-en="Outstanding Volunteer, 3rd World Metaverse Conf.">第三届世界元宇宙大会优秀志愿者</strong><small data-zh="大会志愿服务" data-en="Conference service">大会志愿服务</small></div><span class="honor-date">2025</span></div>
+          <div class="honor-row"><div><strong data-zh="青年园垂钓大赛三等奖" data-en="3rd Place, HUST Youth Garden Fishing Contest">青年园垂钓大赛三等奖</strong><small data-zh="华中科技大学首届垂钓大赛" data-en="Inaugural campus fishing contest">华中科技大学首届垂钓大赛</small></div><span class="honor-date">2025</span></div>
+          <div class="honor-row"><div><strong data-zh="硕士三等学业奖学金" data-en="Third-Class Graduate Scholarship">硕士三等学业奖学金</strong><small data-zh="研究生阶段学业表现" data-en="Graduate academic achievement">研究生阶段学业表现</small></div><span class="honor-date">2024.11</span></div>
+          <div class="honor-row"><div><strong data-zh="自强奖学金" data-en="Self-Strengthening Scholarship">自强奖学金</strong><small data-zh="自我提升与个人成长" data-en="Resilience and personal growth">自我提升与个人成长</small></div><span class="honor-date">2023.06</span></div>
+          <div class="honor-row"><div><strong data-zh="优秀学生干部奖学金" data-en="Outstanding Student Leader Scholarship">优秀学生干部奖学金</strong><small data-zh="学生工作与组织贡献" data-en="Student leadership">学生工作与组织贡献</small></div><span class="honor-date">2022.10</span></div>
+          <div class="honor-row"><div><strong data-zh="核酸检测优秀志愿者" data-en="Outstanding Pandemic Volunteer">核酸检测优秀志愿者</strong><small data-zh="校园疫情防控志愿服务" data-en="Campus public-health service">校园疫情防控志愿服务</small></div><span class="honor-date">2022</span></div>
+          <div class="honor-row"><div><strong data-zh="学习进步奖学金" data-en="Academic Improvement Scholarship">学习进步奖学金</strong><small data-zh="学业成绩显著进步" data-en="Significant academic progress">学业成绩显著进步</small></div><span class="honor-date">2021.10</span></div>
+          <div class="honor-row"><div><strong data-zh="寒假社会实践答辩三等奖" data-en="3rd Prize, Winter Social Practice">寒假社会实践答辩三等奖</strong><small data-zh="华中科技大学社会实践" data-en="HUST social practice program">华中科技大学社会实践</small></div><span class="honor-date">2021</span></div>
+          <div class="honor-row"><div><strong data-zh="寝室文化大赛标兵寝室" data-en="Model Dormitory Award">寝室文化大赛标兵寝室</strong><small data-zh="集体荣誉" data-en="Team honor">集体荣誉</small></div><span class="honor-date">2021</span></div>
+          <div class="honor-row"><div><strong data-zh="《信息技术导论》最佳课程报告" data-en="Best Course Report, Intro to IT">《信息技术导论》最佳课程报告</strong><small data-zh="电信学院课程报告" data-en="School of EIC">电信学院课程报告</small></div><span class="honor-date">2020</span></div>
+        </div>
+      </section>
+
+      <!-- Magazine-Style Life Gallery (Absorbed from activities.html) -->
+      <section class="life-section" id="life">
+        <div class="section-bar">
+          <h2 class="section-heading">
+            <span data-zh="代码之外 · 影像志" data-en="Beyond Code · Photo Journal">代码之外 · 影像志</span>
+            <span class="section-heading-sub" data-zh="点击照片可放大" data-en="CLICK TO ZOOM">点击照片可放大</span>
+          </h2>
+        </div>
+
+        <div class="filter-bar" data-filter-group=".life-card" role="group" aria-label="Filter life moments">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true" data-zh="全部" data-en="All">全部</button>
+          <button class="filter-btn" type="button" data-filter="sports" aria-pressed="false" data-zh="运动" data-en="Sports">运动</button>
+          <button class="filter-btn" type="button" data-filter="campus" aria-pressed="false" data-zh="校园与实践" data-en="Campus & Events">校园与实践</button>
+          <button class="filter-btn" type="button" data-filter="volunteer" aria-pressed="false" data-zh="志愿与竞赛" data-en="Service & Fun">志愿与竞赛</button>
+        </div>
+
+        <div class="life-grid">
+          <!-- BYD Run (Wide) -->
+          <article class="life-card life-card--wide" data-category="sports">
+            <div class="life-media">
+              <img src="/images/activities/optimized/byd-run-1.webp" alt="2025 比亚迪中国青年跑华中科技大学站合影" loading="lazy" data-lightbox-img>
+              <img src="/images/activities/optimized/byd-run-2.webp" alt="2025 比亚迪中国青年跑现场" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--amber" data-zh="运动" data-en="Sports">运动</span><span>2025</span></div>
+              <h3 data-zh="比亚迪中国青年跑 · 华中科技大学站" data-en="BYD China Youth Run at HUST">比亚迪中国青年跑 · 华中科技大学站</h3>
+              <p data-zh="参加比亚迪中国青年跑华科站暨 2025 华中地区 MBA 健康跑，跑步永远是最快把焦虑清空的方式。" data-en="Joined the BYD China Youth Run and 2025 Central China MBA Health Run on campus.">参加比亚迪中国青年跑华科站暨 2025 华中地区 MBA 健康跑，跑步永远是最快把焦虑清空的方式。</p>
+            </div>
+          </article>
+
+          <!-- Fishing Contest (Compact) -->
+          <article class="life-card life-card--compact" data-category="volunteer">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/fishing-contest.webp" alt="2025 华中科技大学首届青年园垂钓大赛三等奖" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--cyan" data-zh="趣味竞赛" data-en="Contest">趣味竞赛</span><span>2025</span></div>
+              <h3 data-zh="青年园垂钓大赛三等奖" data-en="3rd Place · Youth Garden Fishing Contest">青年园垂钓大赛三等奖</h3>
+              <p data-zh="简历里大概最意想不到的一条奖项——在青年园湖边守出来的三等奖。" data-en="Easily the most unexpected trophy on my CV—earned patiently by the campus lake.">简历里大概最意想不到的一条奖项——在青年园湖边守出来的三等奖。</p>
+            </div>
+          </article>
+
+          <!-- Jidian 3v3 Basketball -->
+          <article class="life-card" data-category="sports">
+            <div class="life-media">
+              <img src="/images/activities/optimized/jidian-3v3-1.webp" alt="2024 集电杯 3v3 篮球赛现场" loading="lazy" data-lightbox-img>
+              <img src="/images/activities/optimized/jidian-3v3-2.webp" alt="2024 集电杯 3v3 篮球赛队伍合影" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--amber" data-zh="篮球" data-en="Basketball">篮球</span><span>2024</span></div>
+              <h3 data-zh="集电杯 3v3 篮球赛" data-en="HUST Jidian Cup 3v3 Basketball">集电杯 3v3 篮球赛</h3>
+              <p data-zh="和队友们一起打完华科集电杯 3v3，球场上的默契和对抗总能让人瞬间充满电。" data-en="Competed with teammates in the HUST Jidian Cup 3v3 basketball tournament.">和队友们一起打完华科集电杯 3v3，球场上的默契和对抗总能让人瞬间充满电。</p>
+            </div>
+          </article>
+
+          <!-- Graduation Basketball -->
+          <article class="life-card" data-category="sports">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/graduation-basketball.webp" alt="2024 电信学院毕业杯篮球赛合影" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--amber" data-zh="篮球" data-en="Basketball">篮球</span><span>2024</span></div>
+              <h3 data-zh="电信学院毕业杯篮球赛" data-en="HUST EIC Graduation Cup Basketball">电信学院毕业杯篮球赛</h3>
+              <p data-zh="本科毕业前和学院兄弟们一起留下的最后几场球。" data-en="One last tournament with classmates before wrapping up undergraduate life.">本科毕业前和学院兄弟们一起留下的最后几场球。</p>
+            </div>
+          </article>
+
+          <!-- Neon Night Run -->
+          <article class="life-card life-card--compact" data-category="sports">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/neon-run-2025.webp" alt="2025 华中科技大学荧光夜跑" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--amber" data-zh="夜跑" data-en="Night Run">夜跑</span><span>2024 — 2025</span></div>
+              <h3 data-zh="华中科技大学荧光夜跑" data-en="HUST Neon Night Run">华中科技大学荧光夜跑</h3>
+              <p data-zh="连续两年打卡校园荧光夜跑，晚风里的灯光和人声特别治愈。" data-en="Two years running through a glowing night campus with friends.">连续两年打卡校园荧光夜跑，晚风里的灯光和人声特别治愈。</p>
+            </div>
+          </article>
+
+          <!-- Metaverse Conference -->
+          <article class="life-card life-card--wide" data-category="campus volunteer">
+            <div class="life-media">
+              <img src="/images/activities/optimized/metaverse-conf-1.webp" alt="2025 第三届世界元宇宙大会现场" loading="lazy" data-lightbox-img>
+              <img src="/images/activities/optimized/metaverse-conf-2.webp" alt="2025 第三届世界元宇宙大会合影" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--cyan" data-zh="志愿与参会" data-en="Conference">志愿与参会</span><span>2025</span></div>
+              <h3 data-zh="第三届世界元宇宙大会 · 优秀志愿者" data-en="3rd World Metaverse Conference · Outstanding Volunteer">第三届世界元宇宙大会 · 优秀志愿者</h3>
+              <p data-zh="既作为志愿者保障大会现场，也趁机听了不少前沿产业分享。" data-en="Served on the volunteer crew while catching talks on emerging tech and industry trends.">既作为志愿者保障大会现场，也趁机听了不少前沿产业分享。</p>
+            </div>
+          </article>
+
+          <!-- Entrepreneur Forum -->
+          <article class="life-card" data-category="campus">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/entrepreneur-forum.webp" alt="第十六届华中科技大学企业家（武汉）论坛" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag" data-zh="论坛" data-en="Forum">论坛</span><span>2025</span></div>
+              <h3 data-zh="第十六届华科企业家（武汉）论坛" data-en="16th HUST Entrepreneur Forum">第十六届华科企业家（武汉）论坛</h3>
+              <p data-zh="跳出实验室视角，听一线创业者聊技术如何真正长成产业。" data-en="Stepping outside the lab to hear how research grows into real businesses.">跳出实验室视角，听一线创业者聊技术如何真正长成产业。</p>
+            </div>
+          </article>
+
+          <!-- Admission Video -->
+          <article class="life-card" data-category="campus">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/admission-video.webp" alt="2024 华中科技大学招生宣传视频录制" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag" data-zh="校园" data-en="Campus">校园</span><span>2024</span></div>
+              <h3 data-zh="华科招生宣传视频录制" data-en="HUST Admissions Video Shoot">华科招生宣传视频录制</h3>
+              <p data-zh="镜头前客串了一把，给母校招生宣传视频留下一段热闹的幕后回忆。" data-en="Joined the filming crew for a HUST admissions promo video.">镜头前客串了一把，给母校招生宣传视频留下一段热闹的幕后回忆。</p>
+            </div>
+          </article>
+
+          <!-- Covid Volunteer -->
+          <article class="life-card" data-category="volunteer">
+            <div class="life-media">
+              <img src="/images/activities/optimized/covid-volunteer-1.webp" alt="2022 校园核酸检测志愿服务" loading="lazy" data-lightbox-img>
+              <img src="/images/activities/optimized/covid-volunteer-2.webp" alt="2022 志愿者团队合影" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--cyan" data-zh="志愿服务" data-en="Volunteering">志愿服务</span><span>2022</span></div>
+              <h3 data-zh="校园核酸检测优秀志愿者" data-en="Campus Public-Health Volunteer">校园核酸检测优秀志愿者</h3>
+              <p data-zh="在最需要人手的时候站出来，和同学们一起守住校园日常。" data-en="Stepped up when campus needed extra hands during pandemic testing.">在最需要人手的时候站出来，和同学们一起守住校园日常。</p>
+            </div>
+          </article>
+
+          <!-- Spring Run 2021 -->
+          <article class="life-card" data-category="sports">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/spring-run-2021.webp" alt="2021 华中科技大学春季长跑节 5 公里" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag tag--amber" data-zh="长跑" data-en="5K Run">长跑</span><span>2021</span></div>
+              <h3 data-zh="春季长跑节 5 公里" data-en="HUST Spring 5K Run">春季长跑节 5 公里</h3>
+              <p data-zh="大一参加华科春季长跑节 5 公里，照片左一为时任校长李元元院士。" data-en="Completed the campus Spring 5K as a freshman; then-president Li Yuanyuan appears on the far left.">大一参加华科春季长跑节 5 公里，照片左一为时任校长李元元院士。</p>
+            </div>
+          </article>
+
+          <!-- Zhongyuan Internship -->
+          <article class="life-card" data-category="campus">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/internship.webp" alt="2023 中原电子实习" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag" data-zh="实践" data-en="Internship">实践</span><span>2023</span></div>
+              <h3 data-zh="中原电子工程实习" data-en="Internship at Zhongyuan Electronics">中原电子工程实习</h3>
+              <p data-zh="第一次真正贴近产业一线看通信与电子系统是如何被制造和验证的。" data-en="My first up-close look at industrial engineering practice outside school.">第一次真正贴近产业一线看通信与电子系统是如何被制造和验证的。</p>
+            </div>
+          </article>
+
+          <!-- Stage Play -->
+          <article class="life-card" data-category="campus">
+            <div class="life-media life-media--single">
+              <img src="/images/activities/optimized/stage-play.webp" alt="2018 舞台剧表演合影" loading="lazy" data-lightbox-img>
+            </div>
+            <div class="life-card-body">
+              <div class="life-card-meta"><span class="tag" data-zh="舞台剧" data-en="Theater">舞台剧</span><span>2018</span></div>
+              <h3 data-zh="舞台剧表演" data-en="Stage Play Performance">舞台剧表演</h3>
+              <p data-zh="高中时和大家一起排演舞台剧，在聚光灯下体验了一次完全不同的表达方式。" data-en="A memorable high school stage play—my first taste of collective storytelling on stage.">高中时和大家一起排演舞台剧，在聚光灯下体验了一次完全不同的表达方式。</p>
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
   </main>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sorry Qin</span>
+      <div class="footer-links">
+        <a href="/" data-zh="首页" data-en="Home">首页</a>
+        <a href="/projects.html" data-zh="项目" data-en="Work">项目</a>
+        <a href="/blogs.html" data-zh="随笔" data-en="Notes">随笔</a>
+        <a href="https://github.com/SorryQin" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/script.js"></script>
 </body>
 </html>
